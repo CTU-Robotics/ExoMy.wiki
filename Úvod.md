@@ -1,25 +1,25 @@
-# Úvod / Začínáme (Getting Started)
+# Úvod / Začínáme 
 
-Vítejte v průvodci „Začínáme“ pro váš vlastní rover ExoMy. Tato stránka vám pomůže připravit vše potřebné a nastavit projekt od začátku.
+Tato stránka vám pomůže připravit vše potřebné a nastavit projekt od začátku.
 
 ---
 
-## ✅ Co budete potřebovat
+## Co budete potřebovat
 
 ### 🛠 Mechanické nástroje
-- Sady imbusových klíčů (např. 1.5 mm – 5 mm)  
+- Sady imbusových klíčů (1.5 mm – 5 mm)  
 - Křížový šroubovák  
 - Pinzeta nebo malé kleště  
 - Pilník nebo brusný nástroj pro případné úpravy plastových dílů  
 - (Volitelné) Lepidlo nebo tmel – pokud chcete díly dodatečně zpevnit  
 
-### 💾 Software a konfigurace (pro řízení, elektroniku, programování)  
+### Software a konfigurace (pro řízení, elektroniku, programování)  
 - Operační systém pro řídicí počítač (např. Linux / Raspberry Pi OS / Ubuntu)  
 - Nástroje pro správu kódu (např. Git)  
 - Ovladače a knihovny pro ovládání motorů / serv — dle zvolené elektroniky  
 - Editor nebo IDE pro úpravy kódu / konfigurace  
 
-### 🔌 Elektronické komponenty (přehled základního hardware)  
+### Elektronické komponenty (přehled základního hardware)  
 - Řídicí jednotka (např. Raspberry Pi)  
 - Serva / motory pro pohon kol  
 - Driver / řadič serv / motorů (např. PWM-řadič)  
@@ -28,7 +28,7 @@ Vítejte v průvodci „Začínáme“ pro váš vlastní rover ExoMy. Tato str�
 
 ---
 
-## 📥 Stažení a příprava souborů
+## Stažení a příprava souborů
 
 1. Přejděte do složky s dokumentací/releasem, kde jsou dostupné  
    - 3D modely (STL, STEP, CAD)  
@@ -37,3 +37,8 @@ Vítejte v průvodci „Začínáme“ pro váš vlastní rover ExoMy. Tato str�
    - Další potřebné dokumenty  
 
 2. Doporučená struktura složek po rozbalení:
+/3D_models
+/Electronics
+/Documentation
+/Software
+/Assembly
