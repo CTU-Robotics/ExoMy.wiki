@@ -1,7 +1,7 @@
 * [Hlavní stránka](https://github.com/CTU-Robotics/ExoMy/wiki)
 * Sestava
-  * Úvod
-  * Nákup
+  * [Úvod](https://github.com/CTU-Robotics/ExoMy/wiki/%C3%9Avod)
+  * [Nákup](https://github.com/CTU-Robotics/ExoMy/wiki/N%C3%A1kup)
   * Výroba
-    * 3D tisk
-    * Elektronika
+    * [3D tisk](https://github.com/CTU-Robotics/ExoMy/wiki/3D-tisk)
+    * [Elektronika](https://github.com/CTU-Robotics/ExoMy/wiki/Elektronika)
