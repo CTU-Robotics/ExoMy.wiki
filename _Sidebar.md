@@ -1,5 +1,5 @@
-* Hlavní stránka
-Sestava
+* [Hlavní stránka](https://github.com/CTU-Robotics/ExoMy/wiki)
+* Sestava
   * Úvod
   * Nákup
   * Výroba
