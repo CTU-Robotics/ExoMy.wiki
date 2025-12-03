@@ -1,4 +1,4 @@
-download raspberry pi imager\\
+download raspberry pi imager\n
 insert SD card to computer
 choose device: Raspberry Pi 5
 choose operating system: Raspberry Pi OS (64-bit)
