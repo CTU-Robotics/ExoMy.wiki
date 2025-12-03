@@ -21,3 +21,4 @@
 * type into web browser (connect to the same network): <raspberrypi_ip>:8080
 * sudo apt update && sudo apt install -y python3 python3-smbus python3-evdev && sudo raspi-config nonint do_i2c 0
 * Interface options -> I2C -> Enable
+* Run the main script
