@@ -26,25 +26,25 @@
 * Do the auto start:
 * sudo nano /etc/systemd/system/exomy-camera.service
 
-[Unit]
-Description=ExoMy camera stream + joystick + I2C servos
-After=network-online.target systemd-udevd.service multi-user.target
-Wants=network-online.target
+* [Unit]
+* Description=ExoMy camera stream + joystick + I2C servos
+* After=network-online.target systemd-udevd.service multi-user.target
+* Wants=network-online.target
 
-[Service]
-Type=simple
-User=exomy
-WorkingDirectory=/home/exomy/ExoMy-master
-# Use system Python; if you use a venv, replace with /home/exomy/venv/bin/python
-ExecStart=/usr/bin/python3 /home/exomy/ExoMy-master/camera_stream.py
-Restart=always
-RestartSec=2
-Environment=PYTHONUNBUFFERED=1
-StandardOutput=journal
-StandardError=journal
+* [Service]
+* Type=simple
+* User=exomy
+* WorkingDirectory=/home/exomy/ExoMy-master
+* # Use system Python; if you use a venv, replace with /home/exomy/venv/bin/python
+* ExecStart=/usr/bin/python3 /home/exomy/ExoMy-master/camera_stream.py
+* Restart=always
+* RestartSec=2
+* Environment=PYTHONUNBUFFERED=1
+* StandardOutput=journal
+* StandardError=journal
 
-[Install]
-WantedBy=multi-user.target
+* [Install]
+* WantedBy=multi-user.target
 
 
 * sudo systemctl daemon-reload
