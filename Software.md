@@ -54,3 +54,9 @@
 * sudo systemctl status exomy-camera.service
 * journalctl -u exomy-camera.service -f
 
+```bash
+sudo apt-get update
+sudo apt-get install -y python3-pip python3-smbus python3-dev p7zip-full
+sudo apt updatehostname -I
+sudo apt install python3-picamera2 python3-opencv python3-flask
+hostname -I
