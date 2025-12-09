@@ -12,6 +12,8 @@
 * Set it up (username, password, wifi)
 * Open this repository on RPI
 * Download the code
+* Open terminal by: Ctrl + Alt + T
+* Paste into terminal by Ctrl + Alt + V
 * Download dependencies:
 ```bash
 sudo apt-get update
@@ -31,7 +33,7 @@ whoami
 ls -l /home/exomy/Downloads/exomy.py
 file /usr/bin/python3
 ```
-* Expected: user: exomy; file exists; python → python3.13
+* Expected: user: exomy; file exists; python → python3.13hostname -I
 * Run the script manually:
 ```bash
 cd /home/exomy/Downloads
