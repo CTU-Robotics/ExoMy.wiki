@@ -8,10 +8,11 @@
 * Are you sure you want to continue?: YES
 * When the write finishes, remove SD card
 * Insert SD card to RPI
-* Connect mouse, keyboard, monitor and power supply (ordinary C?)
+* Connect mouse, keyboard, monitor
 * Set it up (username, password, wifi)
 * Open this repository on RPI
 * Download the code
+* Download dependencies:
 ```bash
 sudo apt-get update
 sudo apt-get install -y python3-pip python3-smbus python3-dev p7zip-full
@@ -19,30 +20,44 @@ sudo apt updatehostname -I
 sudo apt install python3-picamera2 python3-opencv python3-flask
 hostname -I
 ```
-* run the camera script
-* type into web browser (connect to the same network): <raspberrypi_ip>:8080
+* Enable I2C communication
 ```bash
-sudo apt update && sudo apt install -y python3 python3-smbus python3-evdev && sudo raspi-config nonint do_i2c 0
+sudo raspi-config nonint do_i2c 0
 ```
 * Interface options -> I2C -> Enable
-* Run the main script
-* Do the calibration
-* Do the auto start:
+* Verify everything:
 ```bash
-sudo nano /etc/systemd/system/exomy-camera.service
+whoami
+ls -l /home/exomy/Downloads/exomy.py
+file /usr/bin/python3
 ```
+* Expected: user: exomy; file exists; python → python3.13
+* Run the script manually:
+```bash
+cd /home/exomy/Downloads
+/usr/bin/python3 exomy.py
+```
+* Do the calibration of drive motors
+* Add permissions (gamepad + I²C)
+```bash
+sudo usermod -aG input,i2c exomy
+```
+* Create the systemd service (auto start):
+```bash
+sudo nano /etc/systemd/system/exomy.service
+```
+* Paste this exact service unit:
 ```bash
 [Unit]
-Description=ExoMy camera stream + joystick + I2C servos
+Description=ExoMy Rover Control (Camera + Gamepad + I2C)
 After=network-online.target systemd-udevd.service multi-user.target
 Wants=network-online.target
 
 [Service]
 Type=simple
 User=exomy
-WorkingDirectory=/home/exomy/ExoMy-master
-# Use system Python; if you use a venv, replace with /home/exomy/venv/bin/python
-ExecStart=/usr/bin/python3 /home/exomy/ExoMy-master/camera_stream.py
+WorkingDirectory=/home/exomy/Downloads
+ExecStart=/usr/bin/python3 /home/exomy/Downloads/exomy.py
 Restart=always
 RestartSec=2
 Environment=PYTHONUNBUFFERED=1
@@ -52,12 +67,36 @@ StandardError=journal
 [Install]
 WantedBy=multi-user.target
 ```
+* Save & exit nano:
 
+* Inside nano: CTRL + O (save)-> ENTER -> CTRL + X (exit)
+* Reload systemd:
 ```bash
 sudo systemctl daemon-reload
-sudo systemctl enable exomy-camera.service
-sudo systemctl start exomy-camera.service
-
-sudo systemctl status exomy-camera.service
-journalctl -u exomy-camera.service -f
 ```
+* Enable at boot:
+```bash
+sudo systemctl enable exomy.service
+```
+* Start it now:
+```bash
+sudo systemctl start exomy.service
+```
+* Check status:
+```bash
+sudo systemctl status exomy.service
+```
+* View live logs:
+```bash
+journalctl -u exomy.service -f
+```
+* Reboot test:
+```bash
+sudo reboot
+```
+* After boot, check:
+```bash
+journalctl -u exomy.service --since "5 minutes ago"
+```
+
+* type into web browser (connect to the same network): <raspberrypi_ip>:8080
