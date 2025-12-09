@@ -98,5 +98,9 @@ sudo reboot
 ```bash
 journalctl -u exomy.service --since "5 minutes ago"
 ```
-
+* Find IP of the rpi by:
+```bash
+hostname -I
+```
 * type into web browser (connect to the same network): <raspberrypi_ip>:8080
+* Now you should see live video feed and you should be able to controll exomy with the gamepad
