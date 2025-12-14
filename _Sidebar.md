@@ -1,6 +1,7 @@
 * [Hlavní stránka](https://github.com/CTU-Robotics/ExoMy/wiki)
-* Sestava
-  * [Úvod](https://github.com/CTU-Robotics/ExoMy/wiki/%C3%9Avod)
+* [Úvod](https://github.com/CTU-Robotics/ExoMy/wiki/%C3%9Avod)
+* Nářadí
+* Lekce
   * [Lekce 1. - Příprava komponent](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-1.-‐-Příprava-komponent)
   * [Lekce 2. - Uložení servo motorů a holderů](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-2.-‐-Uložení-servo-motorů-a-holderů)
   * [Lekce 3. - Elektronika](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-3.-‐-Elektronika)
