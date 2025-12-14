@@ -29,37 +29,36 @@ Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové 
 * cena: 6 000 - 12 000 Kč
 
 ---
-## 📄 Co zde najdete
+## Co zde najdete
 
-- 🚀 **Úvod** — co budete potřebovat a jak začít  
-- 🧩 **Hardware - návod** — seznam dílů, 3D tisk a mechanická montáž  
-- 🔌 **Elektronika - návod** — schéma zapojení, výběr komponent, propojení  
-- 💻 **Software - návod** — instalace ROS / ovladačů / firmware  
-- 🎮 **Ovládání roveru** — joystick, webové UI, autonomie  
-- ❓ **FAQ a řešení problémů**
+- **Úvod** — co budete potřebovat a jak začít  
+- **Hardware - návod** — seznam dílů, 3D tisk a mechanická montáž  
+- **Elektronika - návod** — schéma zapojení, výběr komponent, propojení  
+- **Software - návod** — instalace ROS / ovladačů / kód
+- **Ovládání roveru** — joystick, webové UI, autonomie  
+- **FAQ a řešení problémů**
 
 Pokud chcete hned začít stavět, pokračujte na Úvod.
 ---
 ## Hlavní vlastnosti systému
 
-### 🟦 3D tisknutá konstrukce
+### 3D tisknutá konstrukce
 - Všechny mechanické díly jsou navrženy pro snadný tisk na běžných FDM 3D tiskárnách.  
 - Konstrukce je modulární a umožňuje výměnu nebo úpravu dílů.
 
-### 🟩 Šestikolový podvozek
+### Šestikolový podvozek
 - Každé kolo má vlastní motor.  
 - Přední a zadní kola jsou řiditelná pro vyšší mobilitu.  
 - Rover se dokáže otáčet na místě.
 
-### 🟧 Elektronika založená na Raspberry Pi
-- Hlavní řídicí jednotkou je **Raspberry Pi 4** (nebo vyšší).  
+### Elektronika založená na Raspberry Pi
+- Hlavní řídicí jednotkou je **Raspberry Pi 5**.  
 - Motory jsou ovládány přes I2C rozhraní pomocí motor driverů.  
 - Senzory a periferie lze volitelně rozšířit (kamery, lidar, IMU…).  
 
-### 🟪 Software
+### Software
 - Software je založen na **ROS** (Robot Operating System).  
-- Ovládání přes webové rozhraní, gamepad nebo API.  
-- Simulace přes RViz a Gazebo.
+- Ovládání přes gamepad 
 
 ---
 
@@ -68,21 +67,20 @@ Pokud chcete hned začít stavět, pokračujte na Úvod.
 ExoMy je navržen ve třech hlavních vrstvách:
 
 ### 1) **Mechanická struktura**
-- rám
-- podvozek a ramena
-- řízení kol
+- tělo
+- podvozek
+- kola
 - upevnění elektroniky
+- vrchní část (krk a hlava)
 
 ### 2) **Elektronika**
 - Raspberry Pi (hlavní počítač)  
-- motorové ovladače  
+- motory 
 - napájecí systém  
-- senzory a volitelné rozšíření  
+- kamera 
 
 ### 3) **Software a řízení**
 - ROS nody pro řízení motorů  
-- kinematika pro 6×6 rover  
-- webové uživatelské rozhraní  
-- knihovny pro vlastní robotické úlohy
+- kinematika pro 6×6 rover   
 
 
