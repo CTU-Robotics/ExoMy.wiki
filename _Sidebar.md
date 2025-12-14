@@ -10,7 +10,5 @@
   * [Lekce 6. - Horní část konstrukce](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-6.-‐-Horní-část-konstrukce)
   * [Lekce 7. - Finální kompletace](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-7.-‐-Finální-kompletace)
   * [Nákup](https://github.com/CTU-Robotics/ExoMy/wiki/N%C3%A1kup)
-  * Výroba
-    * [3D tisk](https://github.com/CTU-Robotics/ExoMy/wiki/3D-tisk)
     * [Elektronika](https://github.com/CTU-Robotics/ExoMy/wiki/Elektronika)
     * [Software](https://github.com/CTU-Robotics/ExoMy/wiki/Software)
