@@ -1,0 +1,1 @@
+Potřebný kód ke spuštění 
