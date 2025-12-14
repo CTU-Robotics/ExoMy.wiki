@@ -21,5 +21,3 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
 * Nůžky
 * Fixa na popisky
 * Stahovací pásky (pro organizaci)
-* Elektrikářská páska černá - dobrovolné
-* Nůžky - dobrovolné
