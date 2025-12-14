@@ -6,7 +6,7 @@
   * [Lekce 3. - Elektronika](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-3.-‐-Elektronika)
   * [Lekce 4. - Software a kalibrace](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-4.-‐-Software-a-kalibrace)
   * [Lekce 5. - Sestavení kol a jejich příslušenství](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-5.-‐-Sestavení-kol-a-jejich-příslušenství)
-  * [Lekce 6. - Horní část konstrukce]
+  * [Lekce 6. - Horní část konstrukce](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-6.-‐-Horní-část-konstrukce)
   * [Lekce 7. - Finální kompletace]
   * [Nákup](https://github.com/CTU-Robotics/ExoMy/wiki/N%C3%A1kup)
   * Výroba
