@@ -6,12 +6,8 @@ Tato stránka vám pomůže připravit vše potřebné a nastavit projekt od za�
 
 ## Co budete potřebovat
 
-### 🛠 Mechanické nástroje
-- Sady imbusových klíčů (1.5 mm – 5 mm)  
-- Křížový šroubovák  
-- Pinzeta nebo malé kleště  
-- Pilník nebo brusný nástroj pro případné úpravy plastových dílů  
-- (Volitelné) Lepidlo nebo tmel – pokud chcete díly dodatečně zpevnit  
+### Nářadí 
+Seznam potřebného nářadí, které budete v průběhu výroby ExoMy potřebovat naleznete zde.
 
 ### Software a konfigurace (pro řízení, elektroniku, programování)  
 - Operační systém pro řídicí počítač (např. Linux / Raspberry Pi OS / Ubuntu)  
