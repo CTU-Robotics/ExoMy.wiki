@@ -56,3 +56,58 @@ _**P22_Eye_White**_ - default
 * P01_Chassis
 * P03_Bogie_Bearing
 * P20_Head
+
+## Požadavky na tiskárnu
+
+**Minimální objem tisku:** 202 × 202 × 110 mm (x, y, z)
+
+**Vícebarevná extruze:** Není povinná, používá se pouze pro drobné kosmetické úpravy.
+
+Každá moderní tiskárna, která splňuje výše uvedené požadavky, by měla být schopná vytisknout ExoMy, protože byl navržen s ohledem na tisknutelnost.
+
+ExoMy byl úspěšně vytištěn na následujících tiskárnách:
+
+- Prusa MK4
+- Ender 3 Pro  
+- Ender 5 Pro  
+- Snapmaker 2.0  
+- Ultimaker 2+  
+- Ultimaker 3  
+
+**Filament:** PETG (pro vyšší dodlnost a lepší mechanické vlastnosti) nebo PLA (pro lepší dostupnost). :contentReference[oaicite:4]{index=4}  
+
+> **Doporučení:** pro konstrukční části jako rám, podvozek a nosné části je lepší použít PETG pro vyšší pevnost a odolnost.
+
+> Pokud plánujete používat ExoMy na přímém slunci nebo ve styku s vodou, doporučujeme použít jiný materiál, protože PLA se může změkčit při přímém slunečním záření. **PETG, ABS nebo Nylon** jsou vhodné alternativy při vyšších provozních teplotách nebo kontaktu s vodou.
+
+**Spotřeba filamentů:** Teoreticky stačí 1,5 kg filamentu na celý ExoMy. V praxi se však vždy najdou některé neúspěšné tisky, takže filamentu bude potřeba více.
+
+Díly byly navrženy tak, aby vyžadovaly co nejméně podpůrného materiálu (viz otvory ve tvaru kapky na podvozku). U některých dílů je proto nejlepší podpory úplně vypnout, aby se snížila zbytečná práce po tisku.
+
+Všechny *.STL soubory včetně doporučených nastavení tisku najdete v souborech.
+
+**Doporučení:** Proveďte testovací tisk kol, držáků kol a jejich montážních desek, než vytisknete všech šest. Stejně tak pro bogie a ložiska bogie.
+
+---
+
+# Orientace tisku
+
+.STL soubory by měly být orientovány tak, aby „nejrovnější“ plocha směřovala k podložce tisku. Tím se sníží potřeba podpůrného materiálu. Všechny díly byly navrženy s ohledem na optimální orientaci při tisku, takže věnujte pozornost orientaci.
+
+---
+
+# Post‑processing
+
+- Odstraňte **brim a podpory** po každém tisku.  
+- Doporučeno je nejprve odstranit většinu brim kleštěmi nebo ručně a poté vyčistit hrany odjehlovačem či páječkou.  
+- Pokud se díly zdeformovaly, zkontrolujte, že stále pasují s ostatními částmi.
+
+---
+
+# Závity
+
+**Šrouby** se používají pro montáž většiny dílů, protože zajišťují pevné a spolehlivé spojení.
+
+**Závitové vložky (Threaded Inserts):**  
+Používají se u dílů s vysokým zatížením, které se mají často demontovat.  
+V ExoMy jde o horní kryt nesoucí solární panely a hlavu. Vložené závitové vložky se instalují pomocí pájecího železa — nejprve na špičku, poté pomalu vsunout do dílu. Doporučeno vyzkoušet na testovacím tisku.
