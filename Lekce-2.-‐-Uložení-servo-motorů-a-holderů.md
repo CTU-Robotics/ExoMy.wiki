@@ -1,3 +1,5 @@
+
+
 ## Vybavení:
 1) Šroubováky (křížové)
 2) Šrouby:
