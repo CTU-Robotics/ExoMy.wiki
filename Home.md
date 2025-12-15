@@ -80,7 +80,7 @@ ExoMy je navržen ve třech hlavních vrstvách:
 - kamera 
 
 ### 3) **Software a řízení**
-- ROS nody pro řízení motorů  
+- Kód psaný v jazyce Python 
 - kinematika pro 6×6 rover   
 
 
