@@ -1,5 +1,4 @@
 Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačním systémem **Raspberry Pi OS**. K jeho provozu se používá systém **Ubuntu**. Kód je převážně napsán v **Pythonu**.
----
 
 ## Nastavení
 
@@ -18,19 +17,12 @@ Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačn�
 Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se nazývá **flashing** a soubor s OS se nazývá **image**.
 
 ### Instalace Pi Imager
-
 1. Stáhněte a nainstalujte **[Raspberry Pi Imager](https://downloads.raspberrypi.com/imager/imager_latest.exe)**.  
 2. Připojte SD kartu.  
-3. Vyberte model Raspberry Pi 5, Raspberry Pi OS (64-bit). 
- 
-<img width="720" height="auto" alt="image_720" src="https://github.com/user-attachments/assets/5a2ffde0-7093-4
-<img width="720" height="auto" alt="image_720" src="https://github.com/user-attachments/assets/b458ade2-051e-4305-99ba-7862d4e0e6e0" />
-e0c-85ca-ca632c8de026" />
+3. Vyberte model Raspberry Pi 5, Raspberry Pi OS (64-bit).
 4. Vyberte SD kartu a klikněte **NEXT**. 
-<img width="720" height="auto" alt="image_720" src="https://github.com/user-attachments/assets/527f322d-228e-4880-8433-0c5bf1f2d129" />
 5. Část **Customisation** můžete přeskočit tlačítkem _SKIP CUSTOMISATION_.
 7. Potvrďte tlačítkem **WRITE** zápis OS na SD kartu. Zápisem OS na SD kartu se vymažou veškerá původní data na SD kartě.
-<img width="774" height="auto" alt="image" src="https://github.com/user-attachments/assets/108c2b06-5efb-45f0-983d-6c2f9ac53ad4" />
 ---
 
 ## Konfigurace Raspberry Pi
@@ -40,7 +32,6 @@ e0c-85ca-ca632c8de026" />
 3. Postupujte podle průvodce:  
    - Nastavení země/jazyka/časového pásma  
    - Nastavení uživatele a hesla (doporučeno `exomy`)  
-<img width="720" height="auto" alt="2025-12-09_18_48_02-clipboard_720" src="https://github.com/user-attachments/assets/b1f45f53-98a1-46ad-89d4-b6aab52ad348" />
    - Nastavení obrazovky  
    - Připojení k Wi-Fi  
    - Aktualizace softwaru (může trvat i 30 minut)  
