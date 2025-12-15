@@ -4,7 +4,7 @@ Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačn�
 
 ### Požadované nástroje:
 
-- Počítač/noteboook s čtečkou SD karet  
+- Počítač/noteboook + čtečka SD karet  
 - Micro SD karta (min. 8 GB)  
 - Raspberry Pi 5
 - Monitor  
