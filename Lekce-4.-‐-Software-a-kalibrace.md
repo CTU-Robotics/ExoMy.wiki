@@ -88,7 +88,7 @@ sudo nano /etc/systemd/system/exomy.service
 Vložte do terminálu tuto přesnou jednotku služby:
 ```bash
 [Unit]
-Description=ExoMy Rover Control (Camera + Gamepad + I2C)
+Description=ExoMy Rover Control (Camera + Gamepad + I2C):
 After=network-online.target systemd-udevd.service multi-user.target
 Wants=network-online.target
 
