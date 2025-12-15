@@ -32,10 +32,7 @@ Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové 
 ## Co zde najdete
 
 - **Úvod** — co budete potřebovat a jak začít  
-- **Hardware - návod** — seznam dílů, 3D tisk a mechanická montáž  
-- **Elektronika - návod** — schéma zapojení, výběr komponent, propojení  
-- **Software - návod** — instalace ROS / ovladačů / kód
-- **Ovládání roveru** — joystick, webové UI, autonomie  
+- **Lekce** — seznam jednotlivých lekcí se stručným doplňujícím popisem k výkovým videím
 - **FAQ a řešení problémů**
 
 Pokud chcete hned začít stavět, pokračujte na Úvod.
