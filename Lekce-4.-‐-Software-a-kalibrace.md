@@ -1,4 +1,4 @@
-Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačním systémem **Raspberry Pi OS**. K jeho provozu se používá systém **Ubuntu**. Kód je převážně napsán v **Pythonu**.
+Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačním systémem **Raspberry Pi OS**. K jeho provozu se používá systém **Ubuntu**. Kód je převážně napsán v **Pythonu** a naleznete ho zde v repozitáři v záložce [Code](https://github.com/CTU-Robotics/ExoMy)
 
 ## Nastavení
 
