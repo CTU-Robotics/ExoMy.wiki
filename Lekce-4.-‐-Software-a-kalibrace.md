@@ -74,6 +74,7 @@ cd /home/exomy/Downloads
 ```
 
 Dále proveďte kalibraci motorů
+
 Přidejte oprávnění (gamepad + I²C)
 ```bash
 sudo usermod -aG input,i2c exomy
