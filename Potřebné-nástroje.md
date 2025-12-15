@@ -21,3 +21,9 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
 * Nůžky
 * Fixa na popisky
 * Stahovací pásky (pro organizaci)
+- Počítač/noteboook s čtečkou SD karet  
+- Micro SD karta (min. 8 GB)  
+- Raspberry Pi 5
+- Monitor  
+- micro HDMI na HDMI kabel 
+- Klávesnice a myš  
