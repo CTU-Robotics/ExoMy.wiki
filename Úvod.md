@@ -4,13 +4,14 @@ Tato stránka vám pomůže připravit vše potřebné a nastavit projekt od za�
 
 ---
 ## Videonávody
-* Lekce 1. - Příprava komponent
-* Lekce 2. - Uložení servo motorů a holderů
-* Lekce 3. - Elektronika
-* Lekce 4. - Software a kalibrace
-* Lekce 5. - Sestavení kol a jejich příslušenství
-* Lekce 6. - Horní část konstrukce
-* Lekce 7. - Finální kompletace
+Veškeré návody jsou také dostupné přímo na youtube pražského planetária Planetum.
+* [Lekce 1. - Příprava komponent](url)
+* [Lekce 2. - Uložení servo motorů a holderů]()
+* [Lekce 3. - Elektronika]()
+* [Lekce 4. - Software a kalibrace]()
+* [Lekce 5. - Sestavení kol a jejich příslušenství]()
+* [Lekce 6. - Horní část konstrukce]()
+* [Lekce 7. - Finální kompletace]()
 
 ## Co budete potřebovat
 
