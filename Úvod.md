@@ -3,6 +3,14 @@
 Tato stránka vám pomůže připravit vše potřebné a nastavit projekt od začátku.
 
 ---
+## Videonávody
+* Lekce 1. - Příprava komponent
+* Lekce 2. - Uložení servo motorů a holderů
+* Lekce 3. - Elektronika
+* Lekce 4. - Software a kalibrace
+* Lekce 5. - Sestavení kol a jejich příslušenství
+* Lekce 6. - Horní část konstrukce
+* Lekce 7. - Finální kompletace
 
 ## Co budete potřebovat
 
@@ -26,15 +34,12 @@ Seznam potřebného nářadí, které budete v průběhu výroby ExoMy potřebov
 
 ## Stažení a příprava souborů
 
-1. Přejděte do složky s dokumentací/releasem, kde jsou dostupné  
+* Přejděte do složky s dokumentací/releasem, kde jsou dostupné  
    - 3D modely (STL, STEP, CAD)  
    - Seznam dílů (parts list / bill of materials)  
    - Elektronická schémata  
    - Další potřebné dokumenty  
 
-2. Doporučená struktura složek po rozbalení:
-/3D_models
-/Electronics
-/Documentation
-/Software
-/Assembly
+
+
+
