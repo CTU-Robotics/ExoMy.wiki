@@ -10,10 +10,10 @@ Komponenty, u kterých není poznámka tiskneme s výplní 20 %, podpěrami všu
 
 <img width="1913" height="auto" alt="image" src="https://github.com/user-attachments/assets/c02fbfdc-6138-48fa-8dc5-e8db5467e2cd" />
 
-_**P02_Drill**_ - default
-_**P13_Port_Cover**_ - default 
-_**P20_Head**_ - default
-_**P33_Cam_Holder_Flat**_ - default
+* _**P02_Drill**_ - default
+* _**P13_Port_Cover**_ - default 
+* _**P20_Head**_ - default
+* _**P33_Cam_Holder_Flat**_ - default
 
 
 ## Bílý filament
@@ -30,7 +30,7 @@ _**P22_Eye_White**_ - default
 * _**P15_DCDC_Holddown**_ - default
 * _**P16_Bogie_Cable_Cover**_ - default, počet 2
 * _**P17_Bogie_Cable_Cover**_ - default
-* _**P18_Bogie **_- default, počet 2
+* _**P18_Bogie**_- default, počet 2
 * _**P19_Bogie**_ - default
 * _**P21_Mast**_ - default
 * _**P23_Eye_Pupil**_ - default, počet 2
@@ -61,9 +61,9 @@ _**P22_Eye_White**_ - default
 
 **Minimální objem tisku:** 202 × 202 × 110 mm (x, y, z)
 
-**Vícebarevná extruze:** Není povinná, používá se pouze pro drobné kosmetické úpravy.
+**Vícebarevná extruze:** Není povinná, lze tisknout i bez MMU a obdobných doplňků. Model je navržen, tak aby šel vytisknout jednobarevně.
 
-Každá moderní tiskárna, která splňuje výše uvedené požadavky, by měla být schopná vytisknout ExoMy, protože byl navržen s ohledem na tisknutelnost.
+Každá moderní tiskárna, která splňuje výše uvedené požadavky, by měla být schopná vytisknout ExoMy bez větších komplikací.
 
 ExoMy byl úspěšně vytištěn na následujících tiskárnách:
 
@@ -76,29 +76,26 @@ ExoMy byl úspěšně vytištěn na následujících tiskárnách:
 
 **Filament:** PETG (pro vyšší dodlnost a lepší mechanické vlastnosti) nebo PLA (pro lepší dostupnost). :contentReference[oaicite:4]{index=4}  
 
-> **Doporučení:** pro konstrukční části jako rám, podvozek a nosné části je lepší použít PETG pro vyšší pevnost a odolnost.
+> **Doporučení:** pro konstrukční části jako bogie, chassis a nosné části je lepší použít PETG pro vyšší pevnost a odolnost.
 
 > Pokud plánujete používat ExoMy na přímém slunci nebo ve styku s vodou, doporučujeme použít jiný materiál, protože PLA se může změkčit při přímém slunečním záření. **PETG, ABS nebo Nylon** jsou vhodné alternativy při vyšších provozních teplotách nebo kontaktu s vodou.
 
-**Spotřeba filamentů:** Teoreticky stačí 1,5 kg filamentu na celý ExoMy. V praxi se však vždy najdou některé neúspěšné tisky, takže filamentu bude potřeba více.
+**Spotřeba filamentů:** Teoreticky stačí 1,5 kg filamentu na celý ExoMy. V praxi se však vždy najdou některé neúspěšné tisky, takže filamentu může být potřeba více. Při 100 % úspěšnosti je spotřeba kolem 1.3 kg.
 
-Díly byly navrženy tak, aby vyžadovaly co nejméně podpůrného materiálu (viz otvory ve tvaru kapky na podvozku). U některých dílů je proto nejlepší podpory úplně vypnout, aby se snížila zbytečná práce po tisku.
-
-Všechny *.STL soubory včetně doporučených nastavení tisku najdete v souborech.
-
-**Doporučení:** Proveďte testovací tisk kol, držáků kol a jejich montážních desek, než vytisknete všech šest. Stejně tak pro bogie a ložiska bogie.
+**Doporučení:** Proveďte testovací tisk kol, Wheel Bracket Splits (držení kol) a Wheel Fixing Plates (montážní desky), než vytisknete všech šest. Stejně tak pro Bogie a Bogie  Bearing - u Bogie Bearing také doporučuje i vytisknutí jednoho zkušebního (klidně s méně perimetry a menší výplní) pro trénink zavádění závitových vložek.
 
 ---
 
 # Orientace tisku
 
-.STL soubory by měly být orientovány tak, aby „nejrovnější“ plocha směřovala k podložce tisku. Tím se sníží potřeba podpůrného materiálu. Všechny díly byly navrženy s ohledem na optimální orientaci při tisku, takže věnujte pozornost orientaci.
+.STL soubory by měly být orientovány tak, aby „nejrovnější“ plocha směřovala k podložce tisku. Tím se sníží potřeba podpůrného materiálu. 
+Všechny díly byly navrženy s ohledem na optimální orientaci při tisku, přesto doporučujeme tomu věnovat pozornost.
 
 ---
 
 # Post‑processing
 
-- Odstraňte **brim a podpory** po každém tisku.  
+- Odstraňte **brim (límec) a podpory** po každém tisku.  
 - Doporučeno je nejprve odstranit většinu brim kleštěmi nebo ručně a poté vyčistit hrany odjehlovačem či páječkou.  
 - Pokud se díly zdeformovaly, zkontrolujte, že stále pasují s ostatními částmi.
 
@@ -109,5 +106,5 @@ Všechny *.STL soubory včetně doporučených nastavení tisku najdete v soubor
 **Šrouby** se používají pro montáž většiny dílů, protože zajišťují pevné a spolehlivé spojení.
 
 **Závitové vložky (Threaded Inserts):**  
-Používají se u dílů s vysokým zatížením, které se mají často demontovat.  
-V ExoMy jde o horní kryt nesoucí solární panely a hlavu. Vložené závitové vložky se instalují pomocí pájecího železa — nejprve na špičku, poté pomalu vsunout do dílu. Doporučeno vyzkoušet na testovacím tisku.
+Používají se u dílů s vysokým zatížením, nebo u dílů kde předpokládáme častější demontáž.  
+V ExoMy jde o horní kryt nesoucí solární panely a hlavu. Vložené závitové vložky se instalují pomocí pájecího železa — nejprve na špičku, poté pomalu vsunout do dílu. Doporučeno vyzkoušet na testovacím tisku. Také dbejte na správný směr zavádění - ozubením směrem nahoru
