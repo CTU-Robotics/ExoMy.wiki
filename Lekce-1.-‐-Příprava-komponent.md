@@ -18,7 +18,7 @@ Komponenty, u kterých není poznámka tiskneme s výplní 20 %, podpěrami všu
 
 ## Bílý filament
 
-_**P22_Eye_White**_ - default
+* _**P22_Eye_White**_ - default
 
 ## Černý filament
 
@@ -80,7 +80,7 @@ ExoMy byl úspěšně vytištěn na následujících tiskárnách:
 
 > Pokud plánujete používat ExoMy na přímém slunci nebo ve styku s vodou, doporučujeme použít jiný materiál, protože PLA se může změkčit při přímém slunečním záření. **PETG, ABS nebo Nylon** jsou vhodné alternativy při vyšších provozních teplotách nebo kontaktu s vodou.
 
-**Spotřeba filamentů:** Teoreticky stačí 1,5 kg filamentu na celý ExoMy. V praxi se však vždy najdou některé neúspěšné tisky, takže filamentu může být potřeba více. Při 100 % úspěšnosti je spotřeba kolem 1.3 kg.
+**Spotřeba filamentů:** Teoreticky stačí 1,5 kg filamentu na celý ExoMy. V praxi se však vždy najdou některé neúspěšné tisky, takže filamentu může být potřeba více. Při 100 % úspěšnosti je spotřeba kolem 1,3 kg.
 
 **Doporučení:** Proveďte testovací tisk kol, Wheel Bracket Splits (držení kol) a Wheel Fixing Plates (montážní desky), než vytisknete všech šest. Stejně tak pro Bogie a Bogie  Bearing - u Bogie Bearing také doporučuje i vytisknutí jednoho zkušebního (klidně s méně perimetry a menší výplní) pro trénink zavádění závitových vložek.
 
