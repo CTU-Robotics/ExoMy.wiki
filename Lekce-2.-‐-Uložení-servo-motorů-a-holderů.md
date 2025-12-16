@@ -38,7 +38,9 @@ Po upevnění všech tří Bogie se přesuneme k upevnění držení elektroniky
 
 Dále instalujeme serva pro steering (zatáčení, 180°) do konstrukce Bogie, dbáme na správnou orientaci vůči chassis. Serva však zprvu pojistíme pouze třemi šrouby viz shéma, kde jsou prázdná místa označena středem červených křížků - na tato místa přijde v budoucnu Bogie Cable Cover. Tentokrát se ujistěte, že je držák správně orientován - horní otvory pro šrouby by měly být blíže k výřezu pro porty v Chassis.
 
+
 <img width="812" height="702" alt="image" src="https://github.com/user-attachments/assets/fea8d22c-d2a6-47a6-b555-ef2517bb6ea9" />
+
 
 
 Po upevnění serv pro zatáčení se přesuneme k dalším - kontinuálním pro drive (jízdu). Prostrčíme kabel zespodu Bogie a po vztažení otvorem jej prodloužíme kabelem, který správně zapojíme (černá barva => černá, bílá => bílá) a tento kabel prostrčíme skrz Bogie Bearing dovnitř Chassis. Ihned po protažení kteréhokoliv serva dovnitř Chassis skrz Bogie Bearing je nutno kabel označit viz schéma. Značíme vždy číslem a písmenem - písmeno S a D jako zkratka pro Steer a Drive. Kdybychom značili zpětně je zde vysoká pravděpodobnost chyby značení, kvůli relativně malému prostoru v konstrukci.
