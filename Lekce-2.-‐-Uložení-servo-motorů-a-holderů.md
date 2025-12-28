@@ -36,6 +36,7 @@
 </p>
 Na schématu výše můžete vidět červené křížky, které indikují místa, kde zatím nebudeme montovat šrouby. Do těchto míst půjdou šrouby jiné pro uchycení Cable Cover. Dále je zde zobrazeno značení 1-6 podle kterého si vytvoříme popisky kabeláže.
 
+
 - **Šrouby M4x20 (18 ks)** - dle schématu výše připevníme serva do konstrukce Bogie a dbáme na jejich správnou orientaci (kabelem směrem k Chassis)
 
 ---
