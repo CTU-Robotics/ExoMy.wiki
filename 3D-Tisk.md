@@ -40,7 +40,9 @@ Složku se soubory pro 3D tisk naleznete zde: [Disk](https://drive.google.com/dr
 * _**P32_Wheel_Fixing_Plate_U_Shape**_ - výplň 30 %, perimetry 4, počet 6
 * _**P37_Wheel_Sleeve_Left**_ - default, bez podpěr (nejsou třeba), počet 3
 * _**P38_Wheel_Sleeve_Right**_ - default, bez podpěr (nejsou třeba), počet 3
+
 ---
+
 # Požadavky na tiskárnu
 
 **Minimální objem tisku:** 202 × 202 × 110 mm (x, y, z)
@@ -67,6 +69,8 @@ ExoMy byl úspěšně vytištěn na následujících tiskárnách:
 **Spotřeba filamentů:** Teoreticky stačí 1,5 kg filamentu na celý ExoMy. V praxi se však vždy najdou některé neúspěšné tisky, takže filamentu může být potřeba více. Při 100 % úspěšnosti je spotřeba kolem 1,3 kg.
 
 **Doporučení:** Proveďte testovací tisk kol, Wheel Bracket Splits (držení kol) a Wheel Fixing Plates (montážní desky), než vytisknete všech šest. Stejně tak pro Bogie a Bogie  Bearing - u Bogie Bearing také doporučuje i vytisknutí jednoho zkušebního (klidně s méně perimetry a menší výplní) pro trénink zavádění závitových vložek.
+
+---
 
 # Orientace tisku
 
