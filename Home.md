@@ -49,7 +49,7 @@ Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové 
 - Rover se dokáže otáčet na místě.
 
 ## Elektronika založená na Raspberry Pi
-- Hlavní řídicí jednotkou je **Raspberry Pi 4**.  
+- Hlavní řídicí jednotkou je **Raspberry Pi 5**.  
 - Motory jsou ovládány přes I2C rozhraní pomocí motor driverů.  
 - Senzory a periferie lze volitelně rozšířit (kamery, lidar, IMU…).  
 
