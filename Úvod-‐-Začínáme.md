@@ -20,7 +20,7 @@ Seznam potřebných nástrojů, které budete v průběhu výroby ExoMy potřebo
 ---
 
 # 2. Stažení a příprava souborů
-Jednotlivé konstrukční části ExoMy jako soubory ve formátu .stl připravené k 3D tisku naleznete [zde](https://github.com/CTU-Robotics/ExoMy/wiki/3D-tisk).
+Jednotlivé konstrukční části ExoMy jako soubory ve formátu .stl připravené k 3D tisku naleznete [zde](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-1.-‐-Příprava-komponent#3d-tisk).
 
 ---
 # 3. Videonávody
