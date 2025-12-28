@@ -1,6 +1,7 @@
 * [Hlavní stránka](https://github.com/CTU-Robotics/ExoMy/wiki)
 * [Úvod](https://github.com/CTU-Robotics/ExoMy/wiki/%C3%9Avod)
 * [Potřebné nástroje](https://github.com/CTU-Robotics/ExoMy/wiki/Potřebné-nástroje)
+* [3D Tisk](https://github.com/CTU-Robotics/ExoMy/wiki/3D-tisk)
 * Lekce
   * [Lekce 1. - Příprava komponent](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-1.-‐-Příprava-komponent)
   * [Lekce 2. - Uložení servo motorů a holderů](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-2.-‐-Uložení-servo-motorů-a-holderů)
