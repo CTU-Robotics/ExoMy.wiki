@@ -2,7 +2,7 @@
  Videonávod pro [1. Lekci - Příprava komponent](url)
 
 ---
-# Potřebné vybavení:
+# Potřebné vybavení pro 1. lekci:
 * Páječka
 * Plochý šroubovák 
 * Drátěnka pro očištění páječky
