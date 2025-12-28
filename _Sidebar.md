@@ -4,7 +4,7 @@
 * [3D Tisk](https://github.com/CTU-Robotics/ExoMy/wiki/3D-tisk)
 * Lekce
   * [Lekce 1. - Příprava komponent](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-1.-‐-Příprava-komponent)
-  * [Lekce 2. - Uložení servo motorů a holderů](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-2.-‐-Uložení-servo-motorů-a-holderů)
+  * [Lekce 2. - Podvozek a zapojení serv](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-2.-‐-Uložení-servo-motorů-a-holderů)
   * [Lekce 3. - Elektronika](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-3.-‐-Elektronika)
   * [Lekce 4. - Software a kalibrace](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-4.-‐-Software-a-kalibrace)
   * [Lekce 5. - Dokončení podvozku](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-5.-‐-Sestavení-kol-a-jejich-příslušenství)
