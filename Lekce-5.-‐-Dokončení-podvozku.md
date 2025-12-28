@@ -1,5 +1,5 @@
 # Videonávod
- Videonávod pro [3. Lekci - Sestavení kol a jejich příslušenství](url)
+ Videonávod pro [5. Lekci - Dokončení podvozku](url)
 
 ---
 # Potřebné vybavení:
