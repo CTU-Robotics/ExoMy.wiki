@@ -1,5 +1,5 @@
 * [Hlavní stránka](https://github.com/CTU-Robotics/ExoMy/wiki)
-* [Úvod - Začínáme](https://github.com/CTU-Robotics/ExoMy/wiki/%C3%9Avod)
+* [Úvod - Začínáme](https://github.com/CTU-Robotics/ExoMy/wiki/Úvod-‐-Začínáme)
 * [Potřebné nástroje](https://github.com/CTU-Robotics/ExoMy/wiki/Potřebné-nástroje)
 * [3D Tisk](https://github.com/CTU-Robotics/ExoMy/wiki/3D-tisk)
 * Lekce
