@@ -10,5 +10,3 @@
   * [Lekce 5. - Sestavení kol a jejich příslušenství](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-5.-‐-Sestavení-kol-a-jejich-příslušenství)
   * [Lekce 6. - Horní část konstrukce](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-6.-‐-Horní-část-konstrukce)
   * [Lekce 7. - Finální kompletace](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-7.-‐-Finální-kompletace)
-    * [Elektronika](https://github.com/CTU-Robotics/ExoMy/wiki/Elektronika)
-    * [Software](https://github.com/CTU-Robotics/ExoMy/wiki/Software)
