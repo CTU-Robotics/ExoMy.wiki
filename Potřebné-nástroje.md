@@ -26,6 +26,14 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Nůžky
    * Stahovací pásky (pro organizaci kabeláže)
    * Raspberry Pi Shield
+   * Step down (DC-DC měnič)
+   * Odizolovací kleště nebo nůž
+   * Smršťovací trubička
+   * Horkovzdušná pistole nebo zapalovač
+   * Ventilátor
+   * Krimpovací kleště nebo kombinačky
+   * Spínač (Switch)
+   * LiPo baterie (11.1 V) + LiPo pípák
 ## c) Pro software:
 - Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD karty  
 - Micro SD karta (min. 8 GB)  
