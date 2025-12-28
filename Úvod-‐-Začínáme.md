@@ -1,4 +1,4 @@
-# Co budete potřebovat
+# 1. Co budete potřebovat
 Tato stránka Vám pomůže připravit vše potřebné a nastavit projekt od začátku.
 
 ## Potřebné nástroje a nářadí
@@ -19,11 +19,11 @@ Seznam potřebných nástrojů, které budete v průběhu výroby ExoMy potřebo
 
 ---
 
-# Stažení a příprava souborů
+# 2. Stažení a příprava souborů
 Jednotlivé konstrukční části ExoMy jako soubory ve formátu .stl připravené k 3D tisku naleznete [zde](https://github.com/CTU-Robotics/ExoMy/wiki/3D-tisk).
 
 ---
-# Videonávody
+# 3. Videonávody
 Veškeré návody jsou také dostupné v playlistu přímo na [YouTube kanálu pražského planetária Planetum](https://www.youtube.com/@planetum255).
 * [Lekce 0. - Úvod]()
 * [Lekce 1. - Příprava komponent](url)
