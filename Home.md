@@ -76,7 +76,7 @@ ExoMy je navržen ve třech hlavních vrstvách:
 - Kamera 
 
 ## 3) **Software a řízení**
-- Skript
+- Skripty (pro zprovoznění roveru a pro zprovoznění kamery)
 - Kinematika pro 6×6 rover   
 
 
