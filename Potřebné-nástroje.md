@@ -24,7 +24,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Elektrikářská páska nebo jiná pro popisky kabeláže serv
    * Fixa na popisky pásek
    * Nůžky
-   * Stahovací pásky (pro správu kabeláže)
+   * Stahovací pásky (pro organizaci kabeláže)
 ## c) Pro software:
 - Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD karty  
 - Micro SD karta (min. 8 GB)  
