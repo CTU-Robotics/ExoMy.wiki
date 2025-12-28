@@ -1,7 +1,7 @@
-Složka se soubory pro 3D tisk: [Disk](https://drive.google.com/drive/folders/1bGhguKLeA-hDELdGsJa-H2Xi3bmYBgII?usp=drive_link)
-
 Celkem budeme tisknout ze tří barev filamentu - černá, bílá a další libovolná, my použili tyrkysovou.
 Komponenty, u kterých není poznámka tiskneme s výplní 20 %, podpěrami všude a s dvěma perimetry (defaultně v Prusa Slicer).
+
+Složku se soubory pro 3D tisk naleznete zde: [Disk](https://drive.google.com/drive/folders/1bGhguKLeA-hDELdGsJa-H2Xi3bmYBgII?usp=drive_link)
 
 ## Tyrkysový filament - nebo dle volby
 * _**P01_Chassis**_ - výplň 30 %, perimetry 4, blokace podpěr v oblasti chlazení (hexagony) a na spodní části (logo) - podpěry zde díky orientaci hexagonů nejsou třeba, protože tiskárna je schopna úhel 45° hravě zvládnout. Při ponechání podpěr může být jejich odstranění složitější, ale pořád to jde zvládnout. U části s logem nám to usnadní proces odstraňování podpěr - tiskárna v tomto případě převis také v pohodě zvládá. Užití blokace můžete vidět na snímku níže.
