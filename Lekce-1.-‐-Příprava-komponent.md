@@ -14,7 +14,7 @@
 
 ---
 # Komponenty 3D tisku pro 1. lekci:
-* [P01_Chassis](https://drive.google.com/file/d/1h3v_OEZyvC309LBZJ75u5hAr1kK9IFlu/view?usp=sharing)
+* [P01_Chassis](https://drive.google.com/file/d/1h3v_OEZyvC309LBZJ75u5hAr1kK9IFlu/view?usp=drive_link)
 * [P03_Bogie_Bearing](https://drive.google.com/file/d/1As4rf2jWYXtghcphRuXT7JY4IVBuCCxK/view?usp=drive_link)
 * [P20_Head](https://drive.google.com/file/d/1GXnh2-HlXBgSAzby4C6mOXlE48iQybnr/view?usp=drive_link)
 
