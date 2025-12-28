@@ -1,14 +1,22 @@
-## Vybavení:
+# Videonávod
+Videonávod pro [3. Lekci - Elektronika]
 
-1) Šroubovák křížový
-2) Šrouby:
-    * M4x10 - počet: 4
-    * M4x16 - počet: 2
-    * M3x6 - počet: 4
-3) Raspberry Pi 5
-4) Multimetr
-5) Páječka + pájka
-6) 
+---
 
-## Komponenty:
-P15_DCDC_Holddown
+# Potřebné vybavení pro 3. lekci:
+* Křížový šroubovák 
+* Šrouby:
+    * M4x10 - 4 ks
+    * M4x16 - 2 ks
+    * M3x6 - 4 ks
+* Raspberry Pi 5
+* Multimetr
+* Páječka + pájka
+* Drátěnka pro očištění páječky
+
+--- 
+
+# Komponenty 3D tisku pro 3. lekci:
+* [P15_DCDC_Holddown](https://drive.google.com/file/d/1hrNXurox8wtG6_VJBL86McjheV2n3wkw/view?usp=drive_link)
+
+
