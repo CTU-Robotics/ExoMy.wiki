@@ -7,6 +7,6 @@
   * [Lekce 2. - Podvozek a zapojení serv](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-2.-‐-Uložení-servo-motorů-a-holderů)
   * [Lekce 3. - Elektronika](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-3.-‐-Elektronika)
   * [Lekce 4. - Software a kalibrace](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-4.-‐-Software-a-kalibrace)
-  * [Lekce 5. - Dokončení podvozku](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-5.-‐-Sestavení-kol-a-jejich-příslušenství)
+  * [Lekce 5. - Dokončení podvozku](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-5.-‐-Dokončení-podvozku)
   * [Lekce 6. - Horní část konstrukce](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-6.-‐-Horní-část-konstrukce)
   * [Lekce 7. - Finální kompletace](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-7.-‐-Finální-kompletace)
