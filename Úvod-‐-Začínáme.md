@@ -1,7 +1,5 @@
-Tato stránka Vám pomůže připravit vše potřebné a nastavit projekt od začátku.
-
----
 # Co budete potřebovat
+Tato stránka Vám pomůže připravit vše potřebné a nastavit projekt od začátku.
 
 ## Potřebné nástroje a nářadí
 Seznam potřebných nástrojů, které budete v průběhu výroby ExoMy potřebovat naleznete [zde](https://github.com/CTU-Robotics/ExoMy/wiki/Potřebné-nástroje).
