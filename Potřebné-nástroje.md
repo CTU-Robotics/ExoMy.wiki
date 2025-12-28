@@ -4,6 +4,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
 
 ## a) Pro mechanickou část:
    * Křížové šroubováky
+   * Plochý šroubovák
    * Šrouby:
       * M5x30 - 3 ks
       * M4x10 - 71 ks
@@ -15,6 +16,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Závitové vložky:
       * M5 - 3 ks
       * M4 - 19 ks
+   * Pinzeta
 ## b) Pro zapojení elektroniky:
    * Páječka + pájka
    * Drátěnka pro očištění páječky
