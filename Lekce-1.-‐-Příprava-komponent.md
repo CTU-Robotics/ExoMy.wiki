@@ -1,5 +1,6 @@
 # Videonávod
-Videonávod pro [1. Lekci - Příprava komponent](url)
+ Videonávod pro [1. Lekci - Příprava komponent](url)
+
 ---
 # Potřebné vybavení:
 * Páječka
@@ -10,6 +11,7 @@ Videonávod pro [1. Lekci - Příprava komponent](url)
     * M5 - 3 ks  
     * M4 - 19 ks
 * Pinzeta
+
 ---
 # Komponenty 3D tisku pro 1. lekci:
 * P01_Chassis
