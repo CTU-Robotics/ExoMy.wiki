@@ -2,7 +2,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
 
 > U každé lekce je zmíněno, jaké z těchto nástrojů budete zrovna potřebovat.
 
-### a) Pro mechanickou část:
+## a) Pro mechanickou část:
    * Křížové šroubováky
    * Šrouby:
       * M5x30 - 3 ks
@@ -15,7 +15,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Závitové vložky:
       * M5 - 3 ks
       * M4 - 19 ks
-### b) Pro zapojení elektroniky:
+## b) Pro zapojení elektroniky:
    * Páječka + pájka
    * Drátěnka pro očištění páječky
    * Gumová podložka
@@ -23,7 +23,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Fixa na popisky pásek
    * Nůžky
    * Stahovací pásky (pro správu kabeláže)
-### c) Pro software:
+## c) Pro software:
 - Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD karty  
 - Micro SD karta (min. 8 GB)  
 - Raspberry Pi 5
