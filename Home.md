@@ -22,62 +22,61 @@ Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové 
 * rozměry: 392 mm x 300 mm x 420 mm
 * výdrž baterie: 4 - 5 hodin
 
-### Náklady:
+### Odhad nákladů:
 * čas: 
   * 3D tisk: 2 týdny
   * sestavení: 2 dny
 * cena: 6 000 - 12 000 Kč
 
 ---
-## Co zde najdete
+# Obsah Wiki
 
-- **Úvod** — co budete potřebovat a jak začít  
-- **Lekce** — seznam jednotlivých lekcí se stručným doplňujícím popisem k výkovým videím
+- **Úvod** — jak začít a postupovat. 
+- **Potřebné nástroje** - seznam potřebných nástrojů pro celý projekt ExoMy. U každé lekce je vypsaný konkrétní seznam potřebných nástrojů pro danou lekci.
+- **3D tištěné díly** - soubory konstrukce ExoMy ve formátu .stl připravené k 3D tisku.
+- **Lekce** — seznam jednotlivých lekcí s doplňujícími informacemi k videonávodům + odkazy na samotné videonávody a případné další potřebné materiály.
 - **FAQ a řešení problémů**
 
-Pokud chcete hned začít stavět, pokračujte na Úvod.
 ---
-## Hlavní vlastnosti systému
-
+# Hlavní vlastnosti systému
 ### 3D tisknutá konstrukce
-- Všechny mechanické díly jsou navrženy pro snadný tisk na běžných FDM 3D tiskárnách.  
+- Všechny mechanické díly jsou navrženy pro snadný tisk na PRUSA 3D tiskárnách.  
 - Konstrukce je modulární a umožňuje výměnu nebo úpravu dílů.
 
-### Šestikolový podvozek
+## Šestikolový podvozek
 - Každé kolo má vlastní motor.  
 - Přední a zadní kola jsou řiditelná pro vyšší mobilitu.  
 - Rover se dokáže otáčet na místě.
 
-### Elektronika založená na Raspberry Pi
-- Hlavní řídicí jednotkou je **Raspberry Pi 5**.  
+## Elektronika založená na Raspberry Pi
+- Hlavní řídicí jednotkou je **Raspberry Pi 4**.  
 - Motory jsou ovládány přes I2C rozhraní pomocí motor driverů.  
 - Senzory a periferie lze volitelně rozšířit (kamery, lidar, IMU…).  
 
-### Software
-- Software je založen na **ROS** (Robot Operating System).  
+## Software
+- Software je založen na skriptu v jazyce Python.  
 - Ovládání přes gamepad 
 
 ---
-
-## Architektura systému
+# Architektura systému
 
 ExoMy je navržen ve třech hlavních vrstvách:
 
-### 1) **Mechanická struktura**
-- tělo
-- podvozek
-- kola
-- upevnění elektroniky
-- vrchní část (krk a hlava)
+## 1) **Mechanická struktura**
+- Tělo
+- Podvozek
+- Kola
+- Upevnění elektroniky
+- Vrchní část (krk a hlava)
 
-### 2) **Elektronika**
+## 2) **Elektronika**
 - Raspberry Pi (hlavní počítač)  
-- motory 
-- napájecí systém  
-- kamera 
+- Motory 
+- Napájecí systém  
+- Kamera 
 
-### 3) **Software a řízení**
-- Kód psaný v jazyce Python 
-- kinematika pro 6×6 rover   
+## 3) **Software a řízení**
+- Skript
+- Kinematika pro 6×6 rover   
 
 
