@@ -14,9 +14,9 @@
 
 ---
 # Komponenty 3D tisku pro 1. lekci:
-* P01_Chassis
-* P03_Bogie_Bearing
-* P20_Head
+* [P01_Chassis](https://drive.google.com/file/d/1h3v_OEZyvC309LBZJ75u5hAr1kK9IFlu/view?usp=sharing)
+* [P03_Bogie_Bearing](https://drive.google.com/file/d/1As4rf2jWYXtghcphRuXT7JY4IVBuCCxK/view?usp=drive_link)
+* [P20_Head](https://drive.google.com/file/d/1GXnh2-HlXBgSAzby4C6mOXlE48iQybnr/view?usp=drive_link)
 
 ---
 
@@ -30,8 +30,8 @@
 
 # Závity
 
-**Šrouby** se používají pro montáž většiny dílů, protože zajišťují pevné a spolehlivé spojení.
+* **Šrouby** se používají pro montáž většiny dílů, protože zajišťují pevné a spolehlivé spojení.
 
-**Závitové vložky (Threaded Inserts):**  
+* **Závitové vložky (Threaded Inserts):**   
 Používají se u dílů s vysokým zatížením, nebo u dílů, kde předpokládáme častější demontáž.  
 V ExoMy jde o horní kryt nesoucí solární panely a hlavu. Vložené závitové vložky se instalují pomocí pájecího železa — nejprve na špičku, poté pomalu vsunout do dílu. Doporučujeme vyzkoušet na testovacím tisku. Také dbejte na správný směr zavádění - ozubením směrem nahoru
