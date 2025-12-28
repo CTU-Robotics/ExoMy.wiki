@@ -4,7 +4,7 @@ Celkem budeme tisknout ze tří barev filamentu - černá, bílá a další libo
 Komponenty, u kterých není poznámka tiskneme s výplní 20 %, podpěrami všude a s dvěma perimetry (defaultně v Prusa Slicer).
 
 ## Tyrkysový filament - nebo dle volby
-**P01_Chassis** - výplň 30 %, perimetry 4, blokace podpěr v oblasti chlazení (hexagony) a na spodní části (logo) - podpěry zde díky orientaci hexagonů nejsou třeba, protože tiskárna je schopna úhel 45° hravě zvládnout. Při ponechání podpěr může být jejich odstranění složitější, ale pořád to jde zvládnout. U části s logem nám to usnadní proces odstraňování podpěr - tiskárna v tomto případě převis také v pohodě zvládá. Užití blokace můžete vidět na snímku níže.
+*_**P01_Chassis**_ - výplň 30 %, perimetry 4, blokace podpěr v oblasti chlazení (hexagony) a na spodní části (logo) - podpěry zde díky orientaci hexagonů nejsou třeba, protože tiskárna je schopna úhel 45° hravě zvládnout. Při ponechání podpěr může být jejich odstranění složitější, ale pořád to jde zvládnout. U části s logem nám to usnadní proces odstraňování podpěr - tiskárna v tomto případě převis také v pohodě zvládá. Užití blokace můžete vidět na snímku níže.
 
 <img width="1913" height="auto" alt="image" src="https://github.com/user-attachments/assets/c02fbfdc-6138-48fa-8dc5-e8db5467e2cd" />
 
