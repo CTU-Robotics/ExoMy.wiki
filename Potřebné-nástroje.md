@@ -25,6 +25,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Fixa na popisky pásek
    * Nůžky
    * Stahovací pásky (pro organizaci kabeláže)
+   * Raspberry Pi Shield
 ## c) Pro software:
 - Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD karty  
 - Micro SD karta (min. 8 GB)  
