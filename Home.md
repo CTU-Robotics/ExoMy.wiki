@@ -31,10 +31,10 @@ Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové 
 ---
 # Obsah Wiki
 
-- **Úvod** — jak začít a postupovat. 
-- **Potřebné nástroje** - seznam potřebných nástrojů pro celý projekt ExoMy. U každé lekce je vypsaný konkrétní seznam potřebných nástrojů pro danou lekci.
-- **3D tištěné díly** - soubory konstrukce ExoMy ve formátu .stl připravené k 3D tisku.
-- **Lekce** — seznam jednotlivých lekcí s doplňujícími informacemi k videonávodům + odkazy na samotné videonávody a případné další potřebné materiály.
+- **[Úvod](https://github.com/CTU-Robotics/ExoMy/wiki/Úvod)** — jak začít a postupovat. 
+- **[Potřebné nástroje](https://github.com/CTU-Robotics/ExoMy/wiki/Potřebné-nástroje)** - seznam potřebných nástrojů pro celý projekt ExoMy. U každé lekce je vypsaný konkrétní seznam potřebných nástrojů pro danou lekci.
+- **[3D Tisk](https://github.com/CTU-Robotics/ExoMy/wiki/3D-tisk)** - soubory konstrukce ExoMy ve formátu .stl připravené k 3D tisku.
+- **[Lekce](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce)** — seznam jednotlivých lekcí s doplňujícími informacemi k videonávodům + odkazy na samotné videonávody a případné další potřebné materiály.
 - **FAQ a řešení problémů**
 
 ---
