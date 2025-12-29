@@ -31,12 +31,13 @@
 - **Šrouby M4x10 (12 ks)** - těmito šrouby spojíme konstrukci Chassis s Bogie Bearing, při montáži dbáme na správnou orientaci Bogie Bearing, kde má závitová vložka směrovat dolů, jak bylo ukázáno ve videu
 - **Šrouby M5x30 (3 ks)** - fungují z části jako čep, protlačíme je zkrz Bogie a pak je zašroubujeme do Bogie Bearing závitové vložky, ale neutahujeme je pro možnost pohybu Bogie ze strany na stranu
 - **Šrouby M3x6 (8 ks)** - připevnění všech holderů (Raspi Holders a Battery Holddown)
+* **Šrouby M4x20 (18 ks)** - dle schématu níže připevníme serva do konstrukce Bogie a dbáme na jejich správnou orientaci (kabelem směrem k Chassis)
 <p align = "center">
 <img width="456" height="394" alt="Screenshot 2025-12-16 230600" src="https://github.com/user-attachments/assets/ea9de114-adfa-4811-9f33-4aea151069b7" />
 </p>
-Na schématu výše můžete vidět červené křížky, které indikují místa, kde zatím nebudeme montovat šrouby. Do těchto míst půjdou šrouby jiné pro uchycení Cable Cover. Dále je zde zobrazeno značení 1-6 podle kterého si vytvoříme popisky kabeláže.
+Na schématu můžete vidět červené křížky, které indikují místa, kde zatím nebudeme montovat šrouby. Do těchto míst půjdou šrouby jiné pro uchycení Cable Cover. Dále je zde zobrazeno značení 1-6 podle kterého si vytvoříme popisky kabeláže.
 
-* **Šrouby M4x20 (18 ks)** - dle schématu výše připevníme serva do konstrukce Bogie a dbáme na jejich správnou orientaci (kabelem směrem k Chassis)
+
 
 ---
 
