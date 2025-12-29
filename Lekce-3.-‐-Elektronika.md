@@ -7,8 +7,8 @@ Videonávod pro [3. Lekci - Elektronika](url)
 * Křížový šroubovák 
 * Šrouby:
     * M4x10 - 4 ks
-    * M4x16 - 2 ks
-    * M3x6 - 4 ks
+    * M3x20 - 2 ks
+    * M2.5x6 - 4 ks
 * Raspberry Pi Shield
 * Raspberry Pi 5
 * Step down (DC-DC měnič)
