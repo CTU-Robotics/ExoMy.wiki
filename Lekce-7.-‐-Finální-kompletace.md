@@ -6,11 +6,11 @@
 # Potřebné vybavení:
 * Šroubováky křížové
 * Šrouby:
-      * M4x10 - 3 ks
-      * M4x16 - 6 ks
-      * M3x6 - 3 ks
-      * M3x8 - 2 ks
-      * M2x5 - 4 ks
+     * M4x10 - 3 ks
+     * M4x16 - 6 ks
+     * M3x6 - 3 ks
+     * M3x8 - 2 ks
+     * M2x5 - 4 ks
 * Elektrikářská páska (černá) a nůžky - dobrovolné
 * Kamera
 ---
