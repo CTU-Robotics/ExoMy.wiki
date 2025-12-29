@@ -1,15 +1,31 @@
-# Vybavení:
-* Šroubováky křížové
-* Šrouby:
-   * M4x10 - 4 ks
-   * M3x8 - 14 ks
+# Videonávod
+ Videonávod pro [6. Lekci - Horní část konstrukce](url)
 
 ---
 
-# Komponenty:
+# Potřebné vybavení:
+* Šroubováky křížové
+* Šrouby:
+   * M3x8 - 12 ks
+   * M3x6 - 6 ks
+
+---
+
+# Komponenty 3D tisku:
 * [P11_Top](url)
 * [P12_Solar_Panel](url)
 * [P20_Head](url)
 * [P21_Mast](url)
 * [P22_Eye_White](url)
 * [P23_Eye_Pupil](url)
+
+---
+
+# Detaily kompletace
+
+- **Šrouby M3x6 (6 ks)** - použijeme je pro uchycení Eye White uvnitř hlavy
+- **Šrouby M3x8 (12 ks)** - osm z nich slouží pro montáž krku (Mast) - tyto je nutné pořádně dotáhnout, zvláště pokud budete ExoMy držet za jeho krční část; zbylé čtyři patří k uchopení solárních panelů k Top
+
+
+
+
