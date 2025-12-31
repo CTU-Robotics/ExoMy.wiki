@@ -27,5 +27,14 @@ Videonávod pro [3. Lekci - Elektronika](url)
 
 # Komponenty 3D tisku pro 3. lekci:
 * [P15_DCDC_Holddown](https://drive.google.com/file/d/1hrNXurox8wtG6_VJBL86McjheV2n3wkw/view?usp=drive_link)
+---
+
+# Upozornění:
+* Úplné vybíjení baterie výrazně zkracuje její životnost, proto během ježdění s ExoMy je nutné, aby byl LiPo pípák připojen k baterii pro kontorolu jejího stavu.   
+Jakmile ale přestanete s ExoMy jezdit, pípák ODPOJTE, aby se zamezilo nadměrnému vybíjení baterie a jejímu případnému zničení.
+
+* Dejte si pozor při zapojování kabelů na polaritu: ČERVENÝ kabel (napájení) jde na PLUS, zatímco ČERNÝ kabel (uzemnění) jde na MINUS.   
+Při zaměnění této polarity může dojít ke zkratu a poškození elektroniky.
+
 
 
