@@ -1,22 +1,28 @@
-Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačním systémem **Raspberry Pi OS**. K jeho provozu se používá systém **Ubuntu**. Kód je převážně napsán v **Pythonu** a naleznete ho zde v repozitáři v záložce [Code](https://github.com/CTU-Robotics/ExoMy)
+# Videonávod
+Videonávod pro [4. Lekci - Software a kalibrace](url)
 
-## Nastavení
-
-### Požadované nástroje:
-
-- Počítač/noteboook + čtečka SD karet  
-- Micro SD karta (min. 8 GB)  
-- Raspberry Pi 5
-- Monitor  
-- micro HDMI na HDMI kabel 
-- Klávesnice a myš  
 ---
 
-## Instalace operačního systému
+# Skript
+Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačním systémem **Raspberry Pi OS**. K jeho provozu se používá systém **Ubuntu**.   
+Skript je napsán v **Pythonu** a naleznete ho zde v repozitáři v záložce [Code](https://github.com/CTU-Robotics/ExoMy)
+
+---
+
+# Potřebné vybavení pro 4. lekci:
+- Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD karet
+- Micro SD karta (min. 8 GB)  
+- Raspberry Pi 5
+- Monitor
+- Micro HDMI na HDMI kabel 
+- Klávesnice a myš 
+---
+
+# Instalace operačního systému
 
 Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se nazývá **flashing** a soubor s OS se nazývá **image**.
 
-### Instalace Pi Imager
+## Instalace Pi Imager
 1. Stáhněte a nainstalujte **[Raspberry Pi Imager](https://downloads.raspberrypi.com/imager/imager_latest.exe)**.  
 2. Připojte SD kartu.  
 3. Vyberte model Raspberry Pi 5, Raspberry Pi OS (64-bit).
@@ -25,8 +31,7 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 7. Potvrďte tlačítkem **WRITE** zápis OS na SD kartu. Zápisem OS na SD kartu se vymažou veškerá původní data na SD kartě.
 ---
 
-## Konfigurace Raspberry Pi
-
+# Konfigurace Raspberry Pi
 1. Vložte SD kartu, připojte HDMI, klávesnici, myš a napájení.  
 2. Raspberry Pi nabootuje a zobrazí se desktop s průvodcem nastavením.  
 3. Postupujte podle průvodce:  
@@ -38,10 +43,8 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 
 ---
 
-## Instalace softwaru
-
-V prohlížeči (na Raspberry Pi) otevřete tento repozitář a stáhněte si kód.
-
+# Instalace softwaru
+V prohlížeči (na Raspberry Pi) otevřete tento repozitář a stáhněte si kód.   
 Otevřete terminál (Ctrl + Alt + T) a spusťte:
 ```bash
 sudo apt-get update
