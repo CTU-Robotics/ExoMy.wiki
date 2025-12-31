@@ -3,12 +3,6 @@ Videonávod pro [4. Lekci - Software a kalibrace](url)
 
 ---
 
-# Skript
-Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačním systémem **Raspberry Pi OS**. K jeho provozu se používá systém **Ubuntu**.   
-Skript je napsán v **Pythonu** a naleznete ho zde v repozitáři v záložce [Code](https://github.com/CTU-Robotics/ExoMy)
-
----
-
 # Potřebné vybavení pro 4. lekci:
 - Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD karet
 - Micro SD karta (min. 8 GB)  
@@ -16,6 +10,12 @@ Skript je napsán v **Pythonu** a naleznete ho zde v repozitáři v záložce [C
 - Monitor
 - Micro HDMI na HDMI kabel 
 - Klávesnice a myš 
+---
+
+# Skript
+Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačním systémem **Raspberry Pi OS**. K jeho provozu se používá systém **Ubuntu**.   
+Skript je napsán v **Pythonu** a naleznete ho zde v repozitáři v záložce [Code](https://github.com/CTU-Robotics/ExoMy)
+
 ---
 
 # Instalace operačního systému
@@ -46,6 +46,9 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 # Instalace softwaru
 V prohlížeči (na Raspberry Pi) otevřete tento repozitář a stáhněte si kód.   
 Otevřete terminál (Ctrl + Alt + T) a spusťte:
+> Pro kopírování (Ctrl + C) a vkládání (Ctrl + V) v terminálu je nutné navíc stisknout klávesu Shift, takže kopírujete klávesovou zkratkou Ctrl + Shift + C a vkládáte pomocí Ctrl + Shift + V.   
+
+> Když v Linuxu vyplňujete v terminálu heslo a nevidíte jej, nebojte, terminál reaguje, jen se z bezpečnostních důvodů nezobrazují ani hvězdičky. Heslo prostě vyplňte a stiskněte Enter.
 ```bash
 sudo apt-get update
 sudo apt-get install -y python3-pip python3-smbus python3-dev p7zip-full
@@ -78,7 +81,7 @@ cd /home/exomy/Downloads
 
 Dále proveďte kalibraci motorů
 
-Přidejte oprávnění (gamepad + I²C)
+Přidejte oprávnění (gamepad + I2C)
 ```bash
 sudo usermod -aG input,i2c exomy
 ```
