@@ -36,6 +36,8 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Spínač (Switch)
    * LiPo baterie (11.1 V) + LiPo pípák
    * Nabíječka na baterii
+   * Serva (position) - 6 ks
+   * Serva (velocity) - 6 ks
 ## c) Pro software:
 - Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD karty  
 - Micro SD karta (min. 8 GB)  
