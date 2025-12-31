@@ -6,17 +6,17 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Křížové šroubováky
    * Plochý šroubovák
    * Šrouby:
-      * M5x30 - 3 ks
-      * M4x10 - 65 ks
-      * M4x16 - 6 ks
-      * M3x20 - 2 ks
-      * M3x8 - 46 ks
-      * M3x6 - 9 ks
-      * M2,5x6 - 4 ks
-      * M2x5 - 4 ks
+      * [M5x30 - 3 ks](https://www.prumex.cz/sroub-s-drazkou-phillips-din-7985-m5x30-nerez-a4/)
+      * [M4x10 - 65 ks](https://www.prumex.cz/sroub-s-drazkou-phillips-din-7985-m4x10-nerez-a2/)
+      * [M4x16 - 6 ks](https://www.prumex.cz/sroub-s-drazkou-phillips-din-7985-m4x16-nerez-a2/)
+      * [M3x20 - 2 ks](https://www.prumex.cz/sroub-s-drazkou-phillips-din-7985-m3x20-nerez-a2/)
+      * [M3x8 - 46 ks](https://www.prumex.cz/sroub-s-drazkou-phillips-din-7985-m3x8-nerez-a2/)
+      * [M3x6 - 9 ks](https://www.prumex.cz/sroub-s-drazkou-phillips-din-7985-m3x6-nerez-a2/)
+      * [M2,5x6 - 4 ks](https://www.prumex.cz/sroub-s-drazkou-phillips-din-7985-m2-5x6-nerez-a2/)
+      * [M2x5 - 4 ks](https://www.prumex.cz/sroub-s-drazkou-phillips-din-7985-m2x5-nerez-a2/)
    * Závitové vložky:
-      * M5 - 3 ks
-      * M4 - 19 ks
+      * [M5 - 3 ks](https://www.3djake.cz/cnc-kitchen/zavitove-vlozky-m5-kratke?sai=15451)
+      * [M4 - 19 ks](https://www.3djake.cz/cnc-kitchen/zavitove-vlozky-m4-kratke?sai=15449)
    * Pinzeta
 # b) Pro zapojení elektroniky:
    * Páječka + pájka
