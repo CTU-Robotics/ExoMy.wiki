@@ -12,7 +12,7 @@ Jednotlivé konstrukční části ExoMy jako soubory ve formátu .stl připraven
 
 # 3. Videonávody
 Návod na sestavení vlastního ExoMy od začátku do konce je ve formě videonávodů, na které se jednotlivé stránky lekcí odkazují.   
-Veškeré tyto návody jsou také dostupné v playlistu přímo na [YouTube kanálu pražského planetária Planetum](https://www.youtube.com/@planetum255).
+Veškeré tyto návody jsou také dostupné v playlistu přímo na [YouTube kanálu ESERO Česká republika](https://www.youtube.com/@eserocz/featured).
 * [Lekce 0. - Úvod]()
 * [Lekce 1. - Příprava komponent]()
 * [Lekce 2. - Uložení servo motorů a holderů]()
