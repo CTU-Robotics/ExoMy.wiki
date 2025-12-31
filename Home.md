@@ -26,27 +26,27 @@ Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové 
 * čas: 
   * 3D tisk: 2 týdny
   * sestavení: 2 dny
-* cena: 6 000 - 12 000 Kč
+* cena: 12 000 Kč
 
 ---
 # Obsah Wiki
 
-- **[Úvod - Začínáme](https://github.com/CTU-Robotics/ExoMy/wiki/Úvod)** — jak začít a postupovat. 
-- **[Potřebné nástroje](https://github.com/CTU-Robotics/ExoMy/wiki/Potřebné-nástroje)** - seznam potřebných nástrojů pro celý projekt ExoMy. U každé lekce je vypsaný konkrétní seznam potřebných nástrojů pro danou lekci.
+- **[Úvod - Začínáme](https://github.com/CTU-Robotics/ExoMy/wiki/Úvod-‐-Začínáme)** — jak začít a postupovat. 
+- **[Potřebné nástroje](https://github.com/CTU-Robotics/ExoMy/wiki/Potřebné-nástroje)** - seznam potřebných nástrojů pro celý projekt ExoMy. U každé lekce je také vypsaný konkrétní seznam potřebných nástrojů pouze pro danou lekci.
 - **[3D Tisk](https://github.com/CTU-Robotics/ExoMy/wiki/3D-tisk)** - soubory konstrukce ExoMy ve formátu .stl připravené k 3D tisku.
-- **Lekce** — seznam jednotlivých lekcí s doplňujícími informacemi k videonávodům + odkazy na samotné videonávody a případné další potřebné materiály.
-- **FAQ a řešení problémů**
+- **Lekce** — Pro každou lekci je vytvořena vlastní stránka s doplňujícími informacemi k videonávodům + odkazy na samotné videonávody a případné další potřebné materiály jako komponenty 3D tisku.
+- **Pomoc a zpětná vazba** - pro případné dotazy a problémy
 
 ---
-# Hlavní vlastnosti systému
-### 3D tisknutá konstrukce
+# Hlavní vlastnosti projektu
+## 3D tištěná konstrukce
 - Všechny mechanické díly jsou navrženy pro snadný tisk na PRUSA 3D tiskárnách.  
 - Konstrukce je modulární a umožňuje výměnu nebo úpravu dílů.
 
 ## Šestikolový podvozek
 - Každé kolo má vlastní motor.  
 - Přední a zadní kola jsou řiditelná pro vyšší mobilitu.  
-- Rover se dokáže otáčet na místě.
+- Rover se dokáže otáčet na místě a provádět "crab walking".
 
 ## Elektronika založená na Raspberry Pi
 - Hlavní řídicí jednotkou je **Raspberry Pi 5**.  
@@ -55,7 +55,7 @@ Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové 
 
 ## Software
 - Software je založen na skriptu v jazyce Python.  
-- Ovládání přes gamepad 
+- Ovládání roveru je přes gamepad 
 
 ---
 # Architektura systému
@@ -70,13 +70,13 @@ ExoMy je navržen ve třech hlavních vrstvách:
 - Vrchní část (krk a hlava)
 
 ## 2) **Elektronika**
-- Raspberry Pi (hlavní počítač)  
-- Motory 
+- Raspberry Pi 5 (hlavní počítač)  
+- Servomotory
 - Napájecí systém  
 - Kamera 
 
 ## 3) **Software a řízení**
-- Skripty (pro zprovoznění roveru a pro zprovoznění kamery)
+- Skript (pro zprovoznění roveru a kamery)
 - Kinematika pro 6×6 rover   
 
 
