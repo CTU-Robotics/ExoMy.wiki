@@ -2,7 +2,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
 
 > U každé lekce je zmíněno, jaké z těchto nástrojů budete zrovna potřebovat. Doporučujeme si pořídit pro jistotu více šroubů než je v seznamu napsáno (mohou se lehce ztratit)
 
-## a) Pro mechanickou část:
+# a) Pro mechanickou část:
    * Křížové šroubováky
    * Plochý šroubovák
    * Šrouby:
@@ -18,30 +18,35 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
       * M5 - 3 ks
       * M4 - 19 ks
    * Pinzeta
-## b) Pro zapojení elektroniky:
+# b) Pro zapojení elektroniky:
    * Páječka + pájka
    * Drátěnka pro očištění páječky
-   * Gumová podložka
+   * Silikonová podložka
    * Elektrikářská páska nebo jiná pro popisky kabeláže serv
    * Fixa na popisky pásek
    * Nůžky
    * Stahovací pásky (pro organizaci kabeláže)
-   * Raspberry Pi Shield
-   * Step down (DC-DC měnič)
+   * [Raspberry Pi Shield](https://rpishop.cz/motor-driver-karty/1602-waveshare-servo-driver-hat-pro-raspberry-pi-16kanalovy-12bit-i2c.html)
+   * [Step down (DC-DC měnič)](https://rpishop.cz/napajeni/2868-modul-dc-dc-step-down-menice-s-lm2596-max-3a.html)
    * Odizolovací kleště nebo nůž
    * Smršťovací trubička
    * Horkovzdušná pistole nebo zapalovač
    * Ventilátor
    * Krimpovací kleště nebo kombinačky
    * Spínač (Switch)
-   * LiPo baterie (11.1 V) + LiPo pípák
-   * Nabíječka na baterii
-   * Serva (position) - 6 ks
-   * Serva (velocity) - 6 ks
-## c) Pro software:
+   * [LiPo baterie (11.1 V)](https://www.conrad.cz/cs/p/reely-re-7845963-akupack-li-pol-modelarstvi-11-1-v-3800-mah-clanky-3-20-c-softcase-xt60-2615321.html?utm_source=Order_confirmation&utm_medium=Email&utm_term=2615321) + [LiPo pípák](https://www.conrad.cz/cs/p/pichler-modellbau-c9151-lipo-bzucak-d-x-s-x-v-35-x-25-x-13-mm-1-ks-1697744.html)
+   * [Nabíječka na baterii](https://www.conrad.cz/cs/p/skyrc-b6-mini-modelarska-multifunkcni-nabijecka-6-a-li-pol-lifepo-li-ion-nimh-nicd-pro-olovene-akumulatory-2108370.html) + [Zdroj](https://www.conrad.cz/cs/p/yingjiao-ys35v-1205000-eurozastrcka-12-v-60-w-3435690.html)
+   * [Position (continuous) servomotory](https://cz.mouser.com/ProductDetail/Parallax/900-00005?qs=b0EQgHdmdblOQWsNGSCRcw%3D%3D&countryCode=CZ&currencyCode=CZK) - 6 ks 
+   * [Velocity servomotory](https://cz.mouser.com/ProductDetail/Parallax/900-00008?qs=Ok6sVjDQtqYSeReZa9t%252Bvg%3D%3D&countryCode=CZ&currencyCode=CZK) - 6 ks 
+   * [Napájecí kabel USB-C](https://rpishop.cz/613935/joy-it-napajeci-kabel-5-a-usb-c/)
+   * [Kamera](https://rpishop.cz/mipi-kamerove-moduly/329-raspberry-pi-kamera-modul-v2.html)
+   * [Kabel pro kameru](https://rpishop.cz/mipi/6502-raspberry-pi-5-camera-cable-standard-mini-300-mm.html)
+   * [Prodlužovací kabely](https://cz.mouser.com/ProductDetail/DFRobot/FIT0033?qs=lqAf%2FiVYw9jm%252BBZ%252BGOqFMA%3D%3D&countryCode=CZ&currencyCode=CZK) - 6 ks 
+   * [Červený (+)](https://cz.mouser.com/ProductDetail/TE-Connectivity-Raychem/55A0111-20-2?qs=pLY5GE0xrmJohOzsgrzFEQ%3D%3D) a [černý (-)](https://cz.mouser.com/ProductDetail/TE-Connectivity-Raychem/44A0111-20-0-MX?qs=rGO4O3Mig4hMK3%252BDfSVc4Q%3D%3D) kabel
+# c) Pro software:
 - Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD karty  
 - Micro SD karta (min. 8 GB)  
-- Raspberry Pi 5
+- [Raspberry Pi 5](https://rpishop.cz/raspberry-pi-5/6497-raspberry-pi-5-4gb-ram.html)
 - Monitor  
 - micro HDMI na HDMI kabel 
 - Klávesnice a myš  
