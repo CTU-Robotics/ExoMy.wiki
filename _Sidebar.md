@@ -10,3 +10,4 @@
   * [Lekce 5. - Dokončení podvozku](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-5.-‐-Dokončení-podvozku)
   * [Lekce 6. - Horní část konstrukce](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-6.-‐-Horní-část-konstrukce)
   * [Lekce 7. - Finální kompletace](https://github.com/CTU-Robotics/ExoMy/wiki/Lekce-7.-‐-Finální-kompletace)
+* [Pomoc a zpětná vazba](https://github.com/CTU-Robotics/ExoMy/wiki/Pomoc-a-zpětná-vazba)
