@@ -6,7 +6,7 @@ Videonávod pro [3. Lekci - Elektronika](url)
 # Potřebné vybavení pro 3. lekci:
 * Křížový šroubovák 
 
-<img src="https://github.com/user-attachments/assets/67a79a88-0466-4b93-be01-052b9d261db7" width="550" align="right">
+<img src="https://github.com/user-attachments/assets/67a79a88-0466-4b93-be01-052b9d261db7" width="520" align="right">
 
 * Šrouby:
     * M4x10 - 4 ks
