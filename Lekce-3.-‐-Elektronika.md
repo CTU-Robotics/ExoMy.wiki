@@ -23,6 +23,7 @@ Videonávod pro [3. Lekci - Elektronika](url)
 * Krimpovací kleště nebo kombinačky
 * Spínač (Switch)
 * LiPo baterie (11.1 V) + LiPo pípák
+
 --- 
 
 # Komponenty 3D tisku pro 3. lekci:
