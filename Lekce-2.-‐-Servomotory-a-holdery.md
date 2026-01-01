@@ -45,4 +45,7 @@ Serva ve značíme dle schématu výše číslem a také písmenem S/D. Písmeno
 
 Zároveň před zavedením serv zkrz Bogie Bearing je dobré nemít kabeláž protočenou pro snazší aplikaci Cable Cover v budoucnosti (lze použít později pro fixaci polohy i lepící pásku, ale je lepší na to myslet dříve)
 
+<p align = "center">
+<img src="https://github.com/user-attachments/assets/f9df4316-a2b7-4a54-ad7c-2fb68f1f1937" width="456">
+</p>
 
