@@ -42,3 +42,7 @@
 ---
 
 Při potřebě přístupu do Chassis je důležité nejdříve odmontovat a nebo vypojit kameru z horní části. Při odmontování šroubů, které drží horní a spodní část roveru bez vypojení kamery hrozí nebezpečí poškození části kamery, hlavně jejího spoje s kabelem. Celkově při jakékoliv manipulaci dávejte pozor, jako bylo řečeno ve videu, dřžení kamery v Raspberry je dost náchylné na poškození, stejně tak spojení kamery a jejího kabelu.
+
+<p align="center">
+<img width="450" height="auto" alt="ExoMy" src="https://github.com/user-attachments/assets/c93768e0-ab1c-4c05-8226-1a4855675c51" />
+</p>
