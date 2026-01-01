@@ -16,6 +16,9 @@
 ---
 
 # Komponenty 3D tisku:
+
+<img src="https://github.com/user-attachments/assets/1a80c2a3-fa03-4cab-aae4-421bd5433515" width="400" align="right">
+
 * [P02_Drill](url)
 * [P13_Port_Cover](url)
 * [P16_Bogie_Cable_Cover](url)
