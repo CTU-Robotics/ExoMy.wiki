@@ -5,6 +5,9 @@ Videonávod pro [3. Lekci - Elektronika](url)
 
 # Potřebné vybavení pro 3. lekci:
 * Křížový šroubovák 
+
+<img src="https://github.com/user-attachments/assets/67a79a88-0466-4b93-be01-052b9d261db7" width="550" align="right">
+
 * Šrouby:
     * M4x10 - 4 ks
     * M3x20 - 2 ks
@@ -36,6 +39,3 @@ Jakmile ale přestanete s ExoMy jezdit, pípák ODPOJTE, aby se zamezilo nadměr
 
 * Dejte si pozor při zapojování kabelů na polaritu: ČERVENÝ kabel (napájení) jde na PLUS, zatímco ČERNÝ kabel (uzemnění) jde na MINUS.   
 Při zaměnění této polarity může dojít ke zkratu a poškození elektroniky.
-
-
-
