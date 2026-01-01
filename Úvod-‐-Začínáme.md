@@ -11,7 +11,7 @@ Jednotlivé konstrukční části ExoMy jako soubory ve formátu .stl připraven
 
 
 # 3. Videonávody
-Návod na sestavení vlastního ExoMy od začátku do konce je ve formě videonávodů, na které se jednotlivé stránky lekcí odkazují.   
+Návod na sestavení vlastního ExoMy od začátku do konce je ve formě videonávodů a na stránce každé lekce naleznete jejich příslušný odkaz.
 Veškeré tyto návody jsou také dostupné v playlistu přímo na [YouTube kanálu ESERO Česká republika](https://www.youtube.com/@eserocz/featured).
 * [Lekce 0. - Úvod]()
 * [Lekce 1. - Příprava komponent]()
