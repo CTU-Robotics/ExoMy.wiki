@@ -31,5 +31,6 @@ Při nesprávném nasazení Wheel Bracket Splits na hrot serva a pohnutím motor
 
 Pro eliminaci chyb v opětovném zapojení serv pro drive můžete vždy vypojit pouze jedno ze serv, provléct jej skrz Wheel Bracket Split a provést montáž viz video a po ní servo znovu zapojit a vypojit servo další.
 
-
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/9e6ab92d-cdf5-41b2-b425-8f1f83d96354" width="450">
+</p>
