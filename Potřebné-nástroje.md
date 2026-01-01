@@ -51,4 +51,6 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
 - micro HDMI na HDMI kabel 
 - Klávesnice a myš  
 
-![DSCF3618](https://github.com/user-attachments/assets/439f7852-8833-4268-98d8-d447fb076abe)
+<p align = "center">
+<img width="auto" height="350" alt="Nastroje" src="https://github.com/user-attachments/assets/439f7852-8833-4268-98d8-d447fb076abe">
+</p>
