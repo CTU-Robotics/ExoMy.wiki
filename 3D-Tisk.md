@@ -60,7 +60,7 @@ ExoMy byl úspěšně vytištěn na následujících tiskárnách:
 - Ultimaker 2+  
 - Ultimaker 3  
 
-**Filament:** PETG (pro vyšší dodlnost a lepší mechanické vlastnosti) nebo PLA (pro lepší dostupnost). :contentReference[oaicite:4]{index=4}  
+**Filament:** PETG (pro vyšší dodlnost a lepší mechanické vlastnosti) nebo PLA (pro lepší dostupnost).
 
 > **Doporučení:** pro konstrukční části jako bogie, chassis a nosné části je lepší použít PETG pro vyšší pevnost a odolnost.
 
