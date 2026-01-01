@@ -18,7 +18,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
       * [M5](https://www.3djake.cz/cnc-kitchen/zavitove-vlozky-m5-kratke?sai=15451) - 3 ks
       * [M4](https://www.3djake.cz/cnc-kitchen/zavitove-vlozky-m4-kratke?sai=15449) - 19 ks
    * Pinzeta
-# b) Pro zapojení elektroniky:
+# b) Pro zapojení elektroniky:   
    * Páječka + pájka
    * Drátěnka pro očištění páječky
    * Silikonová podložka
@@ -50,7 +50,3 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
 - Monitor  
 - micro HDMI na HDMI kabel 
 - Klávesnice a myš  
-
-<p align = "center">
-<img width="auto" height="350" alt="Nastroje" src="https://github.com/user-attachments/assets/439f7852-8833-4268-98d8-d447fb076abe">
-</p>
