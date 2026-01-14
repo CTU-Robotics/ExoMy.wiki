@@ -1,5 +1,5 @@
 # Videonávod
- Videonávod pro [7. Lekci - Finální kompletace](url)
+ Videonávod pro [8. Lekci - Finální kompletace](https://youtu.be/e4Smat9UNSo?si=xRmWVkNANdnNECCw)
 
 ---
 
