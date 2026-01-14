@@ -1,5 +1,5 @@
 # Videonávod
- Videonávod pro [5. Lekci - Dokončení podvozku](url)
+ Videonávod pro [6. Lekci - Dokončení podvozku](https://youtu.be/yjRIfWdpTfs?si=yQHk6_YnnjIgQ9Br)
 
 ---
 # Potřebné vybavení:
