@@ -1,5 +1,5 @@
 # Videonávod
- Videonávod pro [2. Lekci - Uložení servo motorů a holderů](url)
+ Videonávod pro [3. Lekci - Uložení servo motorů a holderů](https://youtu.be/9N9tqGkuRqU?si=9Zva9k7A9BlheAbw)
 
 ---
 # Potřebné vybavení:
