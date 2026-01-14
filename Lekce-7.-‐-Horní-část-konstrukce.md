@@ -1,5 +1,5 @@
 # Videonávod
- Videonávod pro [6. Lekci - Horní část konstrukce](url)
+ Videonávod pro [7. Lekci - Horní část konstrukce](https://youtu.be/O6m0KNFRo0Q?si=9eroi2wwxncS-xAX)
 
 ---
 
