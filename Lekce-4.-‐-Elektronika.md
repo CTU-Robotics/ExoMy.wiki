@@ -1,5 +1,5 @@
 # Videonávod
-Videonávod pro [3. Lekci - Elektronika](url)
+Videonávod pro [4. Lekci - Elektronika](https://youtu.be/g8Y6ya_ICLQ?si=XcJhJBlb-2hOlrm2)
 
 ---
 
