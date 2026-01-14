@@ -1,5 +1,5 @@
 # Videonávod
- Videonávod pro [1. Lekci - Příprava komponent](url)
+ Videonávod pro [1. Lekci - Úvod](https://youtu.be/PdgdD7Aw494?si=ECYQbQJSsfy3grqS) a [2. Lekci - Příprava komponent](https://youtu.be/Ec4eodL_mS4?si=wrr-rySdGFUDypMY)
 
 ---
 
