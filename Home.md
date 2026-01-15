@@ -40,7 +40,7 @@ Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové 
 ---
 # Hlavní vlastnosti projektu
 ## 3D tištěná konstrukce
-- Všechny mechanické díly jsou navrženy pro snadný tisk na PRUSA 3D tiskárnách.  
+- Všechny mechanické díly jsou navrženy pro snadný tisk na 3D tiskárnách.  
 - Konstrukce je modulární a umožňuje výměnu nebo úpravu dílů.
 
 ## Šestikolový podvozek
