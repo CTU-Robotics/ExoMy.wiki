@@ -12,15 +12,15 @@ Jednotlivé konstrukční části ExoMy jako soubory ve formátu .stl připraven
 
 # 3. Videonávody
 Návod na sestavení vlastního ExoMy od začátku do konce je ve formě videonávodů a na stránce každé lekce naleznete jejich příslušný odkaz.
-Veškeré tyto návody jsou také dostupné v playlistu přímo na [YouTube kanálu ESERO Česká republika](https://www.youtube.com/@eserocz/featured).
-* [Lekce 0. - Úvod]()
-* [Lekce 1. - Příprava komponent]()
-* [Lekce 2. - Uložení servo motorů a holderů]()
-* [Lekce 3. - Elektronika]()
-* [Lekce 4. - Software a kalibrace]()
-* [Lekce 5. - Sestavení kol a jejich příslušenství]()
-* [Lekce 6. - Horní část konstrukce]()
-* [Lekce 7. - Finální kompletace]()
+Veškeré tyto návody jsou také dostupné v playlistu přímo na [YouTube kanálu ESERO Česká republika](https://www.youtube.com/playlist?list=PLAjXxjEEG-mB8Y8EWyBYSG42KXqzHu3Rj).
+* [Lekce 1. - Úvod](https://www.youtube.com/watch?v=PdgdD7Aw494&list=PLAjXxjEEG-mB8Y8EWyBYSG42KXqzHu3Rj)
+* [Lekce 2. - Příprava komponent](https://www.youtube.com/watch?v=Ec4eodL_mS4&list=PLAjXxjEEG-mB8Y8EWyBYSG42KXqzHu3Rj&index=2)
+* [Lekce 3. - Uložení servo motorů a holderů](https://www.youtube.com/watch?v=9N9tqGkuRqU&list=PLAjXxjEEG-mB8Y8EWyBYSG42KXqzHu3Rj&index=3)
+* [Lekce 4. - Elektronika](https://www.youtube.com/watch?v=g8Y6ya_ICLQ&list=PLAjXxjEEG-mB8Y8EWyBYSG42KXqzHu3Rj&index=4)
+* [Lekce 5. - Software a kalibrace](https://www.youtube.com/watch?v=aZSO3YZU1EU&list=PLAjXxjEEG-mB8Y8EWyBYSG42KXqzHu3Rj&index=5)
+* [Lekce 6. - Sestavení kol a jejich příslušenství](https://www.youtube.com/watch?v=yjRIfWdpTfs&list=PLAjXxjEEG-mB8Y8EWyBYSG42KXqzHu3Rj&index=6)
+* [Lekce 7. - Horní část konstrukce](https://www.youtube.com/watch?v=O6m0KNFRo0Q&list=PLAjXxjEEG-mB8Y8EWyBYSG42KXqzHu3Rj&index=7)
+* [Lekce 8. - Finální kompletace](https://www.youtube.com/watch?v=e4Smat9UNSo&list=PLAjXxjEEG-mB8Y8EWyBYSG42KXqzHu3Rj&index=8)
 
 
 
