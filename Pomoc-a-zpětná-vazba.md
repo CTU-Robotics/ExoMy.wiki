@@ -1,3 +1,3 @@
 Pokud jste narazili na problém, můžete ho nahlásit zde v repozitáři v záložce [Issues](https://github.com/CTU-Robotics/ExoMy/issues) a my se jej pokusíme vyřešit.   
-Nebo nám napište email na cturobotics@gmail.com či na instagram [cturobotics](https://www.instagram.com/cturobotics/#).   
-Budeme rádi i za zpětnou vazbu, jak se Vám dařilo s tvorbou vlastního ExoMy a případné nápady na vylepšení projektu.
+Nebo nám napište na e-mail cturobotics@gmail.com či na instagram [cturobotics](https://www.instagram.com/cturobotics/#).   
+Budeme rádi i za zpětnou vazbu, jak se Vám dařilo s tvorbou vlastního ExoMy a případné nápady na vylepšení projektu :D.
