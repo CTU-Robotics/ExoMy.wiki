@@ -29,7 +29,7 @@ Videonávod pro [4. Lekci - Elektronika](https://youtu.be/g8Y6ya_ICLQ?si=XcJhJBl
 
 --- 
 
-# Komponenty 3D tisku pro 3. lekci:
+# Komponenty 3D tisku:
 * [P15_DCDC_Holddown](https://drive.google.com/file/d/1hrNXurox8wtG6_VJBL86McjheV2n3wkw/view?usp=drive_link)
 ---
 
