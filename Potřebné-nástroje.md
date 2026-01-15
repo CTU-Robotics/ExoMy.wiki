@@ -3,10 +3,10 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
 > U každé lekce je zmíněno, jaké z těchto nástrojů budete zrovna potřebovat. Doporučujeme si pořídit pro jistotu více šroubů než je v seznamu napsáno (mohou se lehce ztratit).
 
 # a) Pro mechanickou část:
-   * 3D Tiskárna (my použili 3D tiskárnu PRUSA MK4)
+   * 3D Tiskárna (my použili 3D tiskárnu [PRUSA MK4](https://www.prusa3d.com/cs/produkt/3d-tiskarna-original-prusa-mk4s-5/))
    * Filamenty pro 3D tisk:
-      * PETG tyrkysový (nebo jinou libovolnou barvu) - 0.5 kg 
-      * PETG bílý - 6 g
+      * PETG tyrkysový (nebo jinou libovolnou barvu) - 0.6 g 
+      * PETG bílý - 18 g
       * PETG černý - 1.5 kg
    * Křížové šroubováky
    * Plochý šroubovák
