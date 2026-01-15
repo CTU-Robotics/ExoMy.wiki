@@ -3,7 +3,7 @@ Videonávod pro [4. Lekci - Elektronika](https://youtu.be/g8Y6ya_ICLQ?si=XcJhJBl
 
 ---
 
-# Potřebné vybavení pro 3. lekci:
+# Potřebné vybavení:
 * Křížový šroubovák 
 
 <img src="https://github.com/user-attachments/assets/67a79a88-0466-4b93-be01-052b9d261db7" width="520" align="right">
