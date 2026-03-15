@@ -26,7 +26,7 @@ Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové 
 * čas: 
   * 3D tisk: 2 týdny
   * sestavení: 2 dny
-* cena: cca 12 000 Kč
+* cena: cca 15 000 Kč
 
 ---
 # Obsah Wiki
