@@ -45,5 +45,5 @@ Při potřebě přístupu do Chassis je důležité nejdříve odmontovat a nebo
 Celkově při jakékoliv manipulaci dávejte pozor, jako bylo řečeno ve videu, dřžení kamery v Raspberry je dost náchylné na poškození, stejně tak spojení kamery a jejího kabelu.
 
 <p align="center">
-<img width="450" height="auto" alt="ExoMy" src="https://github.com/user-attachments/assets/c93768e0-ab1c-4c05-8226-1a4855675c51" />
+<img width="450" height="auto" alt="Exomy" src="https://github.com/user-attachments/assets/3d8487e2-31da-48c6-9076-3675f10f5899" />
 </p>
