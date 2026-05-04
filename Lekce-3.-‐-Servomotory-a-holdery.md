@@ -17,12 +17,12 @@
 
 ---
 # Komponenty 3D tisku:
-* [P01_Chassis](url)
-* [P03_Bogie_Bearing](url)
-* [P04_Battery_Holddown](url)
-* [P14_Raspi_Holder](url) - 2 ks
-* [P18_Bogie](url) - 2 ks
-* [P19_Bogie](url)
+* [P01_Chassis](https://drive.google.com/file/d/1h3v_OEZyvC309LBZJ75u5hAr1kK9IFlu/view?usp=drive_link)
+* [P03_Bogie_Bearing](https://drive.google.com/file/d/1As4rf2jWYXtghcphRuXT7JY4IVBuCCxK/view?usp=drive_link)
+* [P04_Battery_Holddown](https://drive.google.com/file/d/1UnD-lXVUL1ouuB1nVr9ZPWgq5zK3OBih/view?usp=drive_link)
+* [P14_Raspi_Holder](https://drive.google.com/file/d/1Cgv6zzkDn3sSqkZ2cb387NIWJkG_FNPo/view?usp=drive_link) - 2 ks
+* [P18_Bogie](https://drive.google.com/file/d/1LeacqmyLzvL7Yfwu6zfrgfia1Boh138F/view?usp=drive_link) - 2 ks
+* [P19_Bogie](https://drive.google.com/file/d/1V4o945y3shqjPgTyYDNQSPNzrUYRRIm2/view?usp=drive_link)
 
 ---
 
