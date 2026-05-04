@@ -14,7 +14,7 @@ Videonávod pro [5. Lekci - Software a kalibrace](https://youtu.be/aZSO3YZU1EU?s
 
 # Skript
 Veškerý software ExoMy běží na **Raspberry Pi 5** se standardním operačním systémem **Raspberry Pi OS**. K jeho provozu se používá systém **Ubuntu**.   
-Skript je napsán v **Pythonu** a naleznete ho zde v repozitáři v záložce Code ve složce exomy jako soubor [exomy](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/exomy.py)
+Skript je napsán v **Pythonu** a naleznete ho zde v repozitáři v záložce Code ve složce exomy jako soubor [exomy.py](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/exomy.py)
 
 ---
 
