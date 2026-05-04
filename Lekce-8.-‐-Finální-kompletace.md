@@ -17,7 +17,7 @@
 
 # Komponenty 3D tisku:
 
-<img src="https://github.com/user-attachments/assets/1a80c2a3-fa03-4cab-aae4-421bd5433515" width="400" align="right">
+<img src="https://github.com/user-attachments/assets/48217b68-9c1d-41c3-834f-0824f8ed6cf1" width="400" align="right">
 
 * [P02_Drill](url)
 * [P13_Port_Cover](url)
@@ -45,5 +45,5 @@ Při potřebě přístupu do Chassis je důležité nejdříve odmontovat a nebo
 Celkově při jakékoliv manipulaci dávejte pozor, jako bylo řečeno ve videu, dřžení kamery v Raspberry je dost náchylné na poškození, stejně tak spojení kamery a jejího kabelu.
 
 <p align="center">
-<img width="450" height="auto" alt="Exomy" src="https://github.com/user-attachments/assets/3d8487e2-31da-48c6-9076-3675f10f5899" />
+<img width="450" height="auto" alt="exomy" src="https://github.com/user-attachments/assets/a109dc07-026e-4c32-8e27-014fc8b34d10" />
 </p>
