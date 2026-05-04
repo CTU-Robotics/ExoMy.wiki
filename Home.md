@@ -6,7 +6,7 @@ Veškerý hardware i software jsou open-source a byly navrženy s důrazem na je
 Design roveru je inspirován evropským marsovským roverem **Rosalind Franklin** z mise **ExoMars** a napodobuje jeho nejcharakterističtější vlastnosti.
 
 <p align = "center">
-<img width="auto" height="350" alt="Porovnání roverů" src="https://github.com/user-attachments/assets/2c2d1440-5df5-49d5-a938-ab123c3a97c3" />
+<img width="auto" height="350" alt="Porovnání roverů" src="https://github.com/user-attachments/assets/2ddadb1e-3376-42b2-9564-44898f97f3f5" />
 </p>
 
 ExoMy také umožňuje snadné vizuální přizpůsobení, díky čemuž je vhodný jako interaktivní robotická platforma pro děti i dospělé.
@@ -14,7 +14,7 @@ ExoMy také umožňuje snadné vizuální přizpůsobení, díky čemuž je vhod
 Cílem projektu je umožnit každému postavit si vlastní malé šesti-kolové vozítko se samostatným řízením kol, diferenciálním natáčením, a možností přidávání vlastních modulů (kamery, LiDAR, robotická ruka…).
 
 <p align = "center">
-<img width="auto" height="350" alt="Porovnání roverů" src="https://github.com/user-attachments/assets/4e07d71a-2b11-4ae4-b8e4-8f26890ddae0" />
+<img width="auto" height="350" alt="Exomy" src="https://github.com/user-attachments/assets/74c66636-75d6-4d41-9627-a713be0ea09b" />
 </p>
 
 ### Parametry:
