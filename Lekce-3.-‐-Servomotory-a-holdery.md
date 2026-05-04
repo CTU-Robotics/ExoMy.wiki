@@ -33,7 +33,8 @@
 - **Šrouby M3x8 (8 ks)** - připevnění všech holderů (Raspi Holders a Battery Holddown)
 * **Šrouby M4x10 (18 ks)** - dle schématu níže připevníme serva do konstrukce Bogie a dbáme na jejich správnou orientaci (kabelem směrem k Chassis)
 <p align = "center">
-<img width="456" height="394" alt="Screenshot 2025-12-16 230600" src="https://github.com/user-attachments/assets/ea9de114-adfa-4811-9f33-4aea151069b7" />
+<img width="456" height="394" alt="schema montaze" src="https://github.com/user-attachments/assets/a6675848-d108-4fc4-ad61-4ba0608dde57" />
+
 </p>
 Na schématu můžete vidět červené křížky, které indikují místa, kde zatím nebudeme montovat šrouby. Do těchto míst půjdou šrouby jiné pro uchycení Cable Cover. Dále je zde zobrazeno značení 1-6 podle kterého si vytvoříme popisky kabeláže.
 
@@ -46,6 +47,6 @@ Serva ve značíme dle schématu výše číslem a také písmenem S/D. Písmeno
 Zároveň před zavedením serv zkrz Bogie Bearing je dobré nemít kabeláž protočenou pro snazší aplikaci Cable Cover v budoucnosti (lze použít později pro fixaci polohy i lepící pásku, ale je lepší na to myslet dříve)
 
 <p align = "center">
-<img src="https://github.com/user-attachments/assets/f9df4316-a2b7-4a54-ad7c-2fb68f1f1937" width="456">
+<img src="https://github.com/user-attachments/assets/b1934b25-ff2b-4876-ab2d-337d1fec68d7" width="456">
 </p>
 
