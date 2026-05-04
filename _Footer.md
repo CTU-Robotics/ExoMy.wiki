@@ -1,1 +1,1 @@
-<i>ExoMy byl navržen <a href="https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Planetary_Robotics_Laboratory">Laboratoří planetární robotiky ESA</a>, která se specializuje na vývoj mobilních platforem a navigačních systémů misí ESA zaměřených na planetární průzkum.</i>
+ExoMy byl navržen <a href="https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Planetary_Robotics_Laboratory">Laboratoří planetární robotiky ESA</a>, která se specializuje na vývoj mobilních platforem a navigačních systémů misí ESA zaměřených na planetární průzkum.
