@@ -78,5 +78,3 @@ ExoMy je navržen ve třech hlavních vrstvách:
 ## 3) **Software a řízení**
 - Skript (pro zprovoznění roveru a kamery)
 - Kinematika pro 6×6 rover   
-
-<i>ExoMy byl navržen <a href="https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Planetary_Robotics_Laboratory">Laboratoří planetární robotiky ESA</a>, která se specializuje na vývoj mobilních platforem a navigačních systémů misí ESA zaměřených na planetární průzkum.</i>
