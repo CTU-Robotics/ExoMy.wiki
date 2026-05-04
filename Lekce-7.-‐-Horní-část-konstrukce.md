@@ -12,12 +12,12 @@
 ---
 
 # Komponenty 3D tisku:
-* [P11_Top](url)
-* [P12_Solar_Panel](url)
-* [P20_Head](url)
-* [P21_Mast](url)
-* [P22_Eye_White](url)
-* [P23_Eye_Pupil](url)
+* [P11_Top](https://drive.google.com/file/d/11Ehop6SbI58OVXapOJib2ViZuiMou1SR/view?usp=drive_link)
+* [P12_Solar_Panel](https://drive.google.com/file/d/1Z9tiD3uhjWyrs053h6tLVi93hd3LyOk6/view?usp=drive_link)
+* [P20_Head](https://drive.google.com/file/d/1GXnh2-HlXBgSAzby4C6mOXlE48iQybnr/view?usp=drive_link)
+* [P21_Mast](https://drive.google.com/file/d/1-tFcbxBsTIKVGBTvHOWttroov5Y9ukVm/view?usp=drive_link)
+* [P22_Eye_White](https://drive.google.com/file/d/14GagsDwB9WrKAV24Ybl1Y57EBQQoEdGM/view?usp=drive_link)
+* [P23_Eye_Pupil](https://drive.google.com/file/d/1MDOz8NFrtbiE6JAP_EaC6dgttfVPO4xE/view?usp=drive_link)
 
 ---
 
