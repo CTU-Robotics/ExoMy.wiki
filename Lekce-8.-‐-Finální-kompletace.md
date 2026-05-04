@@ -19,14 +19,14 @@
 
 <img src="https://github.com/user-attachments/assets/48217b68-9c1d-41c3-834f-0824f8ed6cf1" width="400" align="right">
 
-* [P02_Drill](url)
-* [P13_Port_Cover](url)
-* [P16_Bogie_Cable_Cover](url)
-* [P17_Bogie_Cable_Cover](url)
-* [P26_Hat](url)
-* [P33_Cam_Holder_Flat](url)
-* [P37_Wheel_Sleeve_Left](url)
-* [P38_Wheel_Sleeve_Right](url)
+* [P02_Drill](https://drive.google.com/file/d/1CfSEag1xCNeVLOJxdULkSEEJvj1kgh3E/view?usp=drive_link)
+* [P13_Port_Cover](https://drive.google.com/file/d/1wLQStYV8me0b5-v2n8hBcz88NzTJg-51/view?usp=drive_link)
+* [P16_Bogie_Cable_Cover](https://drive.google.com/file/d/1msERMWD20tdsyUFLr7qVcED94MnmXv27/view?usp=drive_link)
+* [P17_Bogie_Cable_Cover](https://drive.google.com/file/d/1M04a41ab_7Jeo7dhr2hdxNYmGEK_X2FB/view?usp=drive_link)
+* [P26_Hat](https://drive.google.com/file/d/1TxtXyWlnTZQ9Ubu3hdFQAozJNR45TXoQ/view?usp=drive_link)
+* [P33_Cam_Holder_Flat](https://drive.google.com/file/d/1Hze134x4Vauo8wgXj0Snuq7Ni_lxlq8x/view?usp=drive_link)
+* [P37_Wheel_Sleeve_Left](https://drive.google.com/file/d/1wK1iuSutfPdzQOEUQ9vzdlrr-TR9koNk/view?usp=drive_link)
+* [P38_Wheel_Sleeve_Right](https://drive.google.com/file/d/1JzZRiVK7kOMpZZn8104B-j3wWqpDyR6F/view?usp=drive_link)
 
 ---
 
