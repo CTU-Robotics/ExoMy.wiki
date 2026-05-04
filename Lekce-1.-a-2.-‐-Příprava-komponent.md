@@ -5,7 +5,7 @@
 
 # Potřebné vybavení:
 
-<img src="https://github.com/user-attachments/assets/87c61e5d-ad65-4fb7-936e-18ba7c80e2d0" width="490" align="right">
+<img src="https://github.com/user-attachments/assets/8e88aaa5-66e1-4450-a537-035bc9d42a19" width="490" align="right">
 
 * Páječka
 * Plochý šroubovák 
