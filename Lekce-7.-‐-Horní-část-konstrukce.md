@@ -27,5 +27,5 @@
 - **Šrouby M3x8 (12 ks)** - osm z nich slouží pro montáž krku (Mast) - tyto je nutné pořádně dotáhnout, zvláště pokud budete ExoMy držet za jeho krční část; zbylé čtyři patří k uchopení solárních panelů k Top
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/92eb73ab-1a81-49a9-bda6-23a18de9e648" width="450">
+<img src="https://github.com/user-attachments/assets/5dfb252d-08e1-4896-9749-859f6fcc0fb6" width="450">
 </p>
