@@ -6,7 +6,8 @@ Videonávod pro [4. Lekci - Elektronika](https://youtu.be/g8Y6ya_ICLQ?si=XcJhJBl
 # Potřebné vybavení:
 * Křížový šroubovák 
 
-<img src="https://github.com/user-attachments/assets/67a79a88-0466-4b93-be01-052b9d261db7" width="520" align="right">
+<img src="https://github.com/user-attachments/assets/00bfa8a9-c754-44fd-8d58-dc9f477256fa" width="520" align="right">
+
 
 * Šrouby:
     * M4x10 - 4 ks
