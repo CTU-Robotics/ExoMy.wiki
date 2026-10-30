@@ -43,10 +43,18 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
    - Aktualizace softwaru (může trvat i 30 minut)  
 
 ---
-
 # Instalace softwaru
-V prohlížeči (na Raspberry Pi) otevřete tento repozitář a stáhněte si kódy [exomy.py](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/exomy.py) a [requirements.txt](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/requirements.txt) do složky /home/exomy/Downloads.   
 Otevřete terminál (Ctrl + Alt + T) a spusťte:
+
+```bash
+cd /home/exomy/Downloads
+git clone https://github.com/CTU-Robotics/ExoMy.git
+mv ExoMy/exomy/exomy.py ExoMy/exomy/requirements.txt .
+rm -rf ExoMy
+```
+> Tahle sada příkazů stáhne z repozitáře [exomy.py](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/exomy.py) a [requirements.txt](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/requirements.txt) do složky /home/exomy/Downloads.
+
+Následně nainstalujeme potřebné prerekvizity:
 
 ```bash
 sudo apt-get update
