@@ -93,7 +93,7 @@ Přidejte oprávnění (gamepad + I2C)
 sudo usermod -aG input,i2c exomy
 ```
 
-Vytvořte systemd službu (auto start):
+Vytvořte systemd službu v editoru nano (auto start):
 ```bash
 sudo nano /etc/systemd/system/exomy.service
 ```
@@ -121,7 +121,7 @@ WantedBy=multi-user.target
 ```
 
 Uložte a ukončete nano:
-* Inside nano: CTRL + O (save)-> ENTER -> CTRL + X (exit)
+* Vevnitř nano: CTRL + O (save)-> ENTER -> CTRL + X (exit)
 * Načtěte znovu systemd:
 ```bash
 sudo systemctl daemon-reload
