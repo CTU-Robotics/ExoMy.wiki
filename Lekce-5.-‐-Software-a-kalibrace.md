@@ -4,7 +4,7 @@ Videonávod pro [5. Lekci - Software a kalibrace](https://youtu.be/aZSO3YZU1EU?s
 ---
 
 # Potřebné vybavení:
-- Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD kare
+- Počítač/noteboook se čtečkou SD karet nebo externí čtečku SD karet
 - Micro SD karta (min. 8 GB)  
 - Raspberry Pi 5
 - Monitor
