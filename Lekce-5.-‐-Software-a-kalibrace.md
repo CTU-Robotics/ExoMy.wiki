@@ -62,7 +62,6 @@ sudo apt-get install -y python3-pip python3-smbus python3-dev p7zip-full
 sudo apt updatehostname -I
 sudo apt install python3-picamera2 python3-opencv python3-flask
 sudo pip install -r requirements.txt --break-system.packages
-hostname -I
 ```
 
 > Terminál Vás následně vyzve pro zadání hesla. Jestli ste využili našeho doporučení v předešlém kroku, zadejte heslo `exomy`.
