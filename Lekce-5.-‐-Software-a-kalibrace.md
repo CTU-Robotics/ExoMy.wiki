@@ -32,8 +32,8 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 ---
 
 # Konfigurace Raspberry Pi
-1. Vložte SD kartu, připojte HDMI, klávesnici, myš a napájení.  
-2. Raspberry Pi nabootuje a zobrazí se desktop s průvodcem nastavením.  
+1. Vložte SD kartu, připojte HDMI, klávesnici, myš a napájení na příslušné porty Raspberry Pi.  
+2. Raspberry Pi nabootuje (zapne se) a zobrazí se desktop s průvodcem nastavením.  
 3. Postupujte podle průvodce:  
    - Nastavení země/jazyka/časového pásma  
    - Nastavení uživatele a hesla (doporučeno `exomy`)  
