@@ -58,10 +58,7 @@ Následně nainstalujeme potřebné prerekvizity:
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y python3-pip python3-smbus python3-dev p7zip-full
-sudo apt updatehostname -I
-sudo apt install python3-picamera2 python3-opencv python3-flask
-sudo pip install -r requirements.txt --break-system.packages
+sudo pip install -r requirements.txt --break-system-packages
 ```
 
 > Terminál Vás následně vyzve pro zadání hesla. Jestli ste využili našeho doporučení v předešlém kroku, zadejte heslo `exomy`.
@@ -75,17 +72,6 @@ Povolte I2C komunikaci:
 ```bash
 sudo raspi-config nonint do_i2c 0
 ```
-
-V možnostech rozhraní -> I2C -> Povolit
-Ověřte vše:
-```bash
-whoami
-ls -l /home/exomy/Downloads/exomy.py
-file /usr/bin/python3
-```
-
-Očekávané výsledky: 
-    * uživatel: exomy; file exists; python → python3.13hostname -I
 
 Spusťte skript ručně:
 ```bash
@@ -105,7 +91,7 @@ Vytvořte systemd službu v editoru nano (auto start):
 sudo nano /etc/systemd/system/exomy.service
 ```
 
-Vložte do terminálu tuto přesnou jednotku služby:
+Vložte do okna editora nano tuto přesnou jednotku služby:
 ```bash
 [Unit]
 Description=ExoMy Rover Control (Camera + Gamepad + I2C):
@@ -142,16 +128,6 @@ sudo systemctl enable exomy.service
 Spusťtě službu nyní:
 ```bash
 sudo systemctl start exomy.service
-```
-
-Zkontrolujte stav:
-```bash
-sudo systemctl status exomy.service
-```
-
-Sledujte logy živě:
-```bash
-journalctl -u exomy.service -f
 ```
 
 Otestujte restart (Reboot test):
