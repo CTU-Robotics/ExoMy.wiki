@@ -37,7 +37,7 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 2. Raspberry Pi nabootuje (zapne se) a zobrazí se desktop s průvodcem nastavením.  
 3. Postupujte podle průvodce:  
    - Nastavení země/jazyka/časového pásma  
-   - Nastavení uživatele a hesla (doporučeno `exomy` do všech polí)  
+   - Nastavení uživatele a hesla (doporučeno `exomy` do všech polí jak se bude používat dále v návodu)  
    - Nastavení obrazovky  
    - Připojení k Wi-Fi  
    - Aktualizace softwaru (může trvat i 30 minut)  
@@ -45,7 +45,7 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 ---
 
 # Instalace softwaru
-V prohlížeči (na Raspberry Pi) otevřete tento repozitář a stáhněte si kód [exomy.py](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/exomy.py).   
+V prohlížeči (na Raspberry Pi) otevřete tento repozitář a stáhněte si kód [exomy.py](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/exomy.py) do složky /home/exomy/Downloads.   
 Otevřete terminál (Ctrl + Alt + T) a spusťte:
 
 ```bash
