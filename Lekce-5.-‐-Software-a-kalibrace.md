@@ -45,7 +45,7 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 ---
 
 # Instalace softwaru
-V prohlížeči (na Raspberry Pi) otevřete tento repozitář a stáhněte si kódy [exomy.py](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/exomy.py) a [requirements.txt]https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/requirements.txt do složky /home/exomy/Downloads.   
+V prohlížeči (na Raspberry Pi) otevřete tento repozitář a stáhněte si kódy [exomy.py](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/exomy.py) a [requirements.txt](https://github.com/CTU-Robotics/ExoMy/blob/master/exomy/requirements.txt) do složky /home/exomy/Downloads.   
 Otevřete terminál (Ctrl + Alt + T) a spusťte:
 
 ```bash
@@ -53,6 +53,7 @@ sudo apt-get update
 sudo apt-get install -y python3-pip python3-smbus python3-dev p7zip-full
 sudo apt updatehostname -I
 sudo apt install python3-picamera2 python3-opencv python3-flask
+sudo pip install -r requirements.txt --break-system.packages
 hostname -I
 ```
 
