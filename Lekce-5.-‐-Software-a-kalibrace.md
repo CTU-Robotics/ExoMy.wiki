@@ -28,7 +28,8 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 3. Vyberte model Raspberry Pi 5, Raspberry Pi OS (64-bit).
 4. Vyberte SD kartu a klikněte **NEXT**. 
 5. Další nepovinnou část (**customisation**) můžete přeskočit tlačítkem _SKIP CUSTOMISATION_.
-7. Potvrďte tlačítkem **WRITE** zápis OS na SD kartu. Zápisem OS na SD kartu se vymažou veškerá původní data na SD kartě.
+6. Potvrďte tlačítkem **WRITE** zápis OS na SD kartu. Zápisem OS na SD kartu se vymažou veškerá původní data na SD kartě.
+7. Počkejte na dokončení zápisu na kartu (může trvat až hodinu) a pro dokončení stiskněte tlačítko **FINISH**. 
 ---
 
 # Konfigurace Raspberry Pi
@@ -36,7 +37,7 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 2. Raspberry Pi nabootuje (zapne se) a zobrazí se desktop s průvodcem nastavením.  
 3. Postupujte podle průvodce:  
    - Nastavení země/jazyka/časového pásma  
-   - Nastavení uživatele a hesla (doporučeno `exomy`)  
+   - Nastavení uživatele a hesla (doporučeno `exomy` do všech polí)  
    - Nastavení obrazovky  
    - Připojení k Wi-Fi  
    - Aktualizace softwaru (může trvat i 30 minut)  
@@ -46,9 +47,7 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 # Instalace softwaru
 V prohlížeči (na Raspberry Pi) otevřete tento repozitář a stáhněte si kód.   
 Otevřete terminál (Ctrl + Alt + T) a spusťte:
-> Pro kopírování (Ctrl + C) a vkládání (Ctrl + V) v terminálu je nutné navíc stisknout klávesu Shift, takže kopírujete klávesovou zkratkou Ctrl + Shift + C a vkládáte pomocí Ctrl + Shift + V.   
 
-> Když v Linuxu vyplňujete v terminálu heslo a nevidíte jej, nebojte, terminál reaguje, jen se z bezpečnostních důvodů nezobrazují ani hvězdičky. Heslo prostě vyplňte a stiskněte Enter.
 ```bash
 sudo apt-get update
 sudo apt-get install -y python3-pip python3-smbus python3-dev p7zip-full
@@ -56,6 +55,13 @@ sudo apt updatehostname -I
 sudo apt install python3-picamera2 python3-opencv python3-flask
 hostname -I
 ```
+
+> Terminál Vás následně vyzve pro zadání hesla. Jestli ste využili našeho doporučení v předešlém kroku, zadejte heslo `exomy`.
+
+> Pro kopírování (Ctrl + C) a vkládání (Ctrl + V) v terminálu je nutné navíc stisknout klávesu Shift, takže kopírujete klávesovou zkratkou Ctrl + Shift + C a vkládáte pomocí Ctrl + Shift + V.
+
+> Když v Linuxu vyplňujete v terminálu heslo a nevidíte jej, nebojte, terminál reaguje, jen se z bezpečnostních důvodů nezobrazují ani hvězdičky. Heslo prostě vyplňte a stiskněte Enter.
+
 
 Povolte I2C komunikaci:
 ```bash
