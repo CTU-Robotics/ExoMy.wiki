@@ -27,7 +27,7 @@ Raspberry Pi obvykle nepřichází s OS. Proces vložení OS na SD kartu se naz�
 2. Připojte SD kartu.  
 3. Vyberte model Raspberry Pi 5, Raspberry Pi OS (64-bit).
 4. Vyberte SD kartu a klikněte **NEXT**. 
-5. Část **Customisation** můžete přeskočit tlačítkem _SKIP CUSTOMISATION_.
+5. Další nepovinnou část (**customisation**) můžete přeskočit tlačítkem _SKIP CUSTOMISATION_.
 7. Potvrďte tlačítkem **WRITE** zápis OS na SD kartu. Zápisem OS na SD kartu se vymažou veškerá původní data na SD kartě.
 ---
 
