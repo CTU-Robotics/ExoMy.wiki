@@ -145,6 +145,6 @@ Najděte IP adresu Raspberry Pi:
 hostname -I
 ```
 
-Zadejte ji do webového prohlížeče (musí být ve stejné síti): <raspberrypi_ip>:8080.
+Zadejte ji do webového prohlížeče (musí být ve stejné síti): <raspberrypi_ip>:8080 (Napr.: 192.168.0.1:8080).
 
 Nyní byste měli vidět živý video přenos a měli byste být schopni ovládat ExoMy pomocí gamepadu.
