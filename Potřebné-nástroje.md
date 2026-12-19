@@ -36,7 +36,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Odizolovací kleště nebo nůž
    * Smršťovací trubička
    * Horkovzdušná pistole nebo zapalovač
-   * [Větrák pro Raspberry](https://rpishop.cz/aktivni/1644-vetrak-pro-raspberry-pi-30cm-kabel.html#tab-description)
+   * [Větrák](https://rpishop.cz/aktivni/1644-vetrak-pro-raspberry-pi-30cm-kabel.html)
    * Krimpovací kleště nebo kombinačky
    * Spínač (Switch)
    * [LiPo baterie (11.1 V)](https://www.conrad.cz/cs/p/reely-re-7845963-akupack-li-pol-modelarstvi-11-1-v-3800-mah-clanky-3-20-c-softcase-xt60-2615321.html?utm_source=Order_confirmation&utm_medium=Email&utm_term=2615321) + [LiPo pípák](https://www.conrad.cz/cs/p/pichler-modellbau-c9151-lipo-bzucak-d-x-s-x-v-35-x-25-x-13-mm-1-ks-1697744.html)
