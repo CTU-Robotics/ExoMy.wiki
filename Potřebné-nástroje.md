@@ -41,8 +41,8 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * [Přepínač (Switch)](https://rpishop.cz/653571/led-kolebkovy-prepinac-cervena-dioda/)
    * [LiPo baterie (11.1 V)](https://www.conrad.cz/cs/p/reely-re-7845963-akupack-li-pol-modelarstvi-11-1-v-3800-mah-clanky-3-20-c-softcase-xt60-2615321.html?utm_source=Order_confirmation&utm_medium=Email&utm_term=2615321) + [LiPo pípák](https://www.conrad.cz/cs/p/pichler-modellbau-c9151-lipo-bzucak-d-x-s-x-v-35-x-25-x-13-mm-1-ks-1697744.html)
    * [Nabíječka na baterii](https://www.conrad.cz/cs/p/skyrc-b6-mini-modelarska-multifunkcni-nabijecka-6-a-li-pol-lifepo-li-ion-nimh-nicd-pro-olovene-akumulatory-2108370.html) + [Zdroj](https://www.conrad.cz/cs/p/yingjiao-ys35v-1205000-eurozastrcka-12-v-60-w-3435690.html)
-   * [Position (continuous) servomotory](https://cz.mouser.com/ProductDetail/Parallax/900-00005?qs=b0EQgHdmdblOQWsNGSCRcw%3D%3D&countryCode=CZ&currencyCode=CZK) - 6 ks 
-   * [Velocity servomotory](https://cz.mouser.com/ProductDetail/Parallax/900-00008?qs=Ok6sVjDQtqYSeReZa9t%252Bvg%3D%3D&countryCode=CZ&currencyCode=CZK) - 6 ks 
+   * Position (continuous) servomotory - 6 ks: [DigiKey](https://www.digikey.cz/en/products/detail/parallax-inc/900-00005/361277) · [Mouser*](https://cz.mouser.com/ProductDetail/Parallax/900-00005?qs=b0EQgHdmdblOQWsNGSCRcw%3D%3D&countryCode=CZ&currencyCode=CZK)
+   * Velocity servomotory - 6 ks: [DigiKey](https://www.digikey.com/en/products/detail/parallax-inc/900-00008/1774454) · [Mouser*](https://cz.mouser.com/ProductDetail/Parallax/900-00008?qs=Ok6sVjDQtqYSeReZa9t%252Bvg%3D%3D&countryCode=CZ&currencyCode=CZK)
    * [Napájecí kabel USB-C](https://rpishop.cz/613935/joy-it-napajeci-kabel-5-a-usb-c/)
    * [Kamera](https://rpishop.cz/mipi-kamerove-moduly/329-raspberry-pi-kamera-modul-v2.html)
    * [Kabel pro kameru](https://rpishop.cz/mipi/6502-raspberry-pi-5-camera-cable-standard-mini-300-mm.html)
@@ -54,4 +54,6 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
 - [Raspberry Pi 5](https://rpishop.cz/raspberry-pi-5/6497-raspberry-pi-5-4gb-ram.html)
 - Monitor  
 - micro HDMI na HDMI kabel 
-- Klávesnice a myš  
+- Klávesnice a myš
+
+\* Pouze pro firemní zákazníky (IČO/DIČ).
