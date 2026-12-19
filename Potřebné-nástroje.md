@@ -38,7 +38,7 @@ V průběhu sestavování ExoMy budete během jednotlivých lekcí potřebovat t
    * Horkovzdušná pistole nebo zapalovač
    * [Větrák](https://rpishop.cz/aktivni/1644-vetrak-pro-raspberry-pi-30cm-kabel.html)
    * Krimpovací kleště nebo kombinačky
-   * Spínač (Switch)
+   * [Přepínač (Switch)](https://rpishop.cz/653571/led-kolebkovy-prepinac-cervena-dioda/)
    * [LiPo baterie (11.1 V)](https://www.conrad.cz/cs/p/reely-re-7845963-akupack-li-pol-modelarstvi-11-1-v-3800-mah-clanky-3-20-c-softcase-xt60-2615321.html?utm_source=Order_confirmation&utm_medium=Email&utm_term=2615321) + [LiPo pípák](https://www.conrad.cz/cs/p/pichler-modellbau-c9151-lipo-bzucak-d-x-s-x-v-35-x-25-x-13-mm-1-ks-1697744.html)
    * [Nabíječka na baterii](https://www.conrad.cz/cs/p/skyrc-b6-mini-modelarska-multifunkcni-nabijecka-6-a-li-pol-lifepo-li-ion-nimh-nicd-pro-olovene-akumulatory-2108370.html) + [Zdroj](https://www.conrad.cz/cs/p/yingjiao-ys35v-1205000-eurozastrcka-12-v-60-w-3435690.html)
    * [Position (continuous) servomotory](https://cz.mouser.com/ProductDetail/Parallax/900-00005?qs=b0EQgHdmdblOQWsNGSCRcw%3D%3D&countryCode=CZ&currencyCode=CZK) - 6 ks 
